@@ -6696,7 +6696,7 @@
   },
   "A5044052313": {
     "Name": "Dominic Frigon",
-    "total_publications": "2",
+    "total_publications": "3",
     "publications": {
       "W7167796195": {
         "title": "A Framework for Antimicrobial Resistance Risk Assessment, Monitoring, and Risk-Reduction Practices along the Reused Water\u2013Soil\u2013Crop\u2013Human Continuum",
@@ -6721,6 +6721,18 @@
         "type": "preprint",
         "doi": "10.2139/ssrn.6502767",
         "created": "2026-04-02"
+      },
+      "W7240259415": {
+        "title": "Boosting Methane Production at Low Temperatures: The Role of Zero Valent Iron-Driven Syntrophy in Anaerobic Digestion",
+        "year": "2026-11-26",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Chenxiao Liu, Dominic Frigon",
+        "url": "https://doi.org/10.64898/2026.11.24.768983",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2026.11.24.768983",
+        "created": "2026-11-28"
       }
     }
   },
