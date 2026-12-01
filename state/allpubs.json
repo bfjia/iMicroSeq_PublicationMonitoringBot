@@ -961,7 +961,7 @@
   },
   "A5002721372": {
     "Name": "Ayush Kumar",
-    "total_publications": "2",
+    "total_publications": "3",
     "publications": {
       "W7223031735": {
         "title": "Targeting electrochemical signalling pathways for cancer therapy",
@@ -986,6 +986,18 @@
         "type": "preprint",
         "doi": "10.64898/2026.03.26.714502",
         "created": "2026-03-31"
+      },
+      "W7239422968": {
+        "title": "Folate receptor \u03b1-mediated folate acquisition promotes radioresistance by integrating the transsulfuration pathway and HIF-1\u03b1 signaling",
+        "year": "2026-11-25",
+        "publisher": "Redox Biology",
+        "author": "Hira Lal Goel, Tao Wang, Boris Dimitrov, Ayush Kumar, Christi A Wisniewski, Thomas J. FitzGerald, Arthur M. Mercurio",
+        "url": "https://doi.org/10.1016/j.redox.2026.104505",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1016/j.redox.2026.104505",
+        "created": "2026-11-25"
       }
     }
   },
@@ -2347,7 +2359,7 @@
   },
   "A5012803072": {
     "Name": "Andrew G. McArthur",
-    "total_publications": "6",
+    "total_publications": "7",
     "publications": {
       "W4414553099": {
         "title": "Ciprofloxacin resistance in Klebsiella pneumoniae: phenotype prediction from genotype and global distribution of resistance determinants",
@@ -2420,6 +2432,18 @@
         "type": "preprint",
         "doi": "10.1099/acmi.0.001340.v1",
         "created": "2026-03-06"
+      },
+      "W4417331845": {
+        "title": "Increasing the predictive accuracy of the Resistance Gene Identifier by evaluating antimicrobial resistance gene over- and underprediction",
+        "year": "2025-12-15",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Karyn M Mukiri, Brian P. Alcock, Amogelang R. Raphenya, Andrew G. McArthur",
+        "url": "https://doi.org/10.64898/2025.12.11.693720",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2025.12.11.693720",
+        "created": "2025-12-15"
       }
     }
   },
@@ -3606,7 +3630,7 @@
   },
   "A5050508415": {
     "Name": "Graham Gagnon",
-    "total_publications": "11",
+    "total_publications": "12",
     "publications": {
       "W7213467744": {
         "title": "Assessment of UV LED Scale And Feasibility For Municipal Disinfection",
@@ -3739,6 +3763,18 @@
         "type": "preprint",
         "doi": "10.21203/rs.3.rs-11623515/v1",
         "created": "2026-09-05"
+      },
+      "W7237075957": {
+        "title": "Evaluating passive sampling as a lower-cost alternative to large-volume electropositive filtration for viral monitoring in a freshwater river",
+        "year": "2027-01-01",
+        "publisher": "Environmental Science Water Research & Technology",
+        "author": "Taylor Prest, Emalie K. Hayes, Madison Gouthro, Amina K. Stoddart, Graham A. Gagnon",
+        "url": "https://doi.org/10.1039/d6ew00628k",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1039/d6ew00628k",
+        "created": "2026-11-21"
       }
     }
   },
@@ -5268,7 +5304,7 @@
   },
   "A5034701753": {
     "Name": "Doug Manuel",
-    "total_publications": "19",
+    "total_publications": "20",
     "publications": {
       "W7212754274": {
         "title": "COMPASS I: Near-term artificial intelligence capabilities and project ideas for primary care from a modified virtual nominal group technique study (Preprint)",
@@ -5497,6 +5533,18 @@
         "type": "preprint",
         "doi": "10.48550/arxiv.2604.18762",
         "created": "2026-04-23"
+      },
+      "W7163519866": {
+        "title": "Expanding the PHES-ODM: A Comprehensive, Open-Source Data Model for the Future of Wastewater-Based Epidemiology",
+        "year": "2026-06-04",
+        "publisher": "Microorganisms",
+        "author": "Mathew Thomson, Jean-David Therrien, Nikho A Hizon, Janet Ting-mei Lin, Martin Wellman, E. M. Sion, Carol Bennett, Peter A. Vanrolleghem, Douglas G. Manuel",
+        "url": "https://doi.org/10.3390/microorganisms14061267",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.3390/microorganisms14061267",
+        "created": "2026-06-05"
       }
     }
   },
@@ -6960,7 +7008,7 @@
   },
   "A5045094286": {
     "Name": "Lori Bradford",
-    "total_publications": "11",
+    "total_publications": "12",
     "publications": {
       "W7153344838": {
         "title": "Indigenous knowledge-informed HVAC design for reserve health facilities: a mixed-method case study on Prairie reserves",
@@ -7093,6 +7141,18 @@
         "type": "conference-paper",
         "doi": "10.1109/icsedi66420.2026.11568329",
         "created": "2026-06-23"
+      },
+      "W7196982032": {
+        "title": "Confusion, communication, and consent: ELSI barriers to genomics-enhanced remediation in Alberta\u2019s oil sands",
+        "year": "2026-08-07",
+        "publisher": "Frontiers in Genetics",
+        "author": "Michelle Tilford-Shaw, Max Pospisil, Lori Bradford, Graham Strickert, Diane Dupont",
+        "url": "https://doi.org/10.3389/fgene.2026.1889489",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.3389/fgene.2026.1889489",
+        "created": "2026-08-07"
       }
     }
   },
@@ -7314,7 +7374,7 @@
   },
   "A5015660108": {
     "Name": "Catherine Carrillo",
-    "total_publications": "3",
+    "total_publications": "4",
     "publications": {
       "W7164130739": {
         "title": "Tracking Extended-Spectrum \u03b2-Lactamase-Producing Escherichia coli Across Human Communities and Dairy Ecosystems: A One Health Investigation",
@@ -7351,6 +7411,18 @@
         "type": "article",
         "doi": "10.1128/mra.01097-26",
         "created": "2026-11-12"
+      },
+      "W7120064060": {
+        "title": "Showcasing the Canadian GRDI-AMR One Health Project: advancing genomics research for combatting antimicrobial resistance",
+        "year": "2026-01-01",
+        "publisher": "Canadian Journal of Microbiology",
+        "author": "Edward Topp, Catherine D. Carrillo, Tim Angus McAllister, D. Wilkinson",
+        "url": "https://doi.org/10.1139/cjm-2025-0077",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "editorial",
+        "doi": "10.1139/cjm-2025-0077",
+        "created": "2026-01-10"
       }
     }
   },
@@ -7788,7 +7860,7 @@
   },
   "A5020213915": {
     "Name": "Hugo Asselin",
-    "total_publications": "22",
+    "total_publications": "23",
     "publications": {
       "W7225157540": {
         "title": "Planning under uncertainty: Explaining divergences between planned and harvested areas in Qu\u00e9bec\u2019s public forests (1999\u20132013)",
@@ -8053,6 +8125,18 @@
         "type": "article",
         "doi": "10.1139/cjfas-2026-0027",
         "created": "2026-11-19"
+      },
+      "W7111244756": {
+        "title": "Key challenges of community forestry implementation in the Democratic Republic of Congo: A stakeholders' perspective analysis",
+        "year": "2026-11-12",
+        "publisher": "Forest Policy and Economics",
+        "author": "Prince Baraka Lucungu, Hugo Asselin, C\u00e9dric Vermeulen, G\u00e9ant Chuma Basimine, Narayan Dhital, Jean Semeki Ngabinzeke, Jean-Paul Kibambe Lubamba, Kaki Mokuba H\u00e9ritier, Raymond Samndong, Christian Mwemezi Ngangura, Cuma Mushagalusa Fid\u00e8le, Th\u00e9ophile Gata Dikulukila, Damase Phambu Khasa",
+        "url": "https://doi.org/10.1016/j.forpol.2026.103961",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1016/j.forpol.2026.103961",
+        "created": "2025-12-10"
       }
     }
   },

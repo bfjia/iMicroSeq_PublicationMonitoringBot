@@ -1,1 +1,56 @@
-{}
+{
+  "A5002721372": {
+    "Name": "Ayush Kumar",
+    "total_new": "1",
+    "publications": {
+      "W7239422968": {
+        "title": "Folate receptor \u03b1-mediated folate acquisition promotes radioresistance by integrating the transsulfuration pathway and HIF-1\u03b1 signaling",
+        "year": "2026-11-25",
+        "publisher": "Redox Biology",
+        "author": "Hira Lal Goel, Tao Wang, Boris Dimitrov, Ayush Kumar, Christi A Wisniewski, Thomas J. FitzGerald, Arthur M. Mercurio",
+        "url": "https://doi.org/10.1016/j.redox.2026.104505",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1016/j.redox.2026.104505",
+        "created": "2026-11-25"
+      }
+    }
+  },
+  "A5050508415": {
+    "Name": "Graham Gagnon",
+    "total_new": "1",
+    "publications": {
+      "W7237075957": {
+        "title": "Evaluating passive sampling as a lower-cost alternative to large-volume electropositive filtration for viral monitoring in a freshwater river",
+        "year": "2027-01-01",
+        "publisher": "Environmental Science Water Research & Technology",
+        "author": "Taylor Prest, Emalie K. Hayes, Madison Gouthro, Amina K. Stoddart, Graham A. Gagnon",
+        "url": "https://doi.org/10.1039/d6ew00628k",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1039/d6ew00628k",
+        "created": "2026-11-21"
+      }
+    }
+  },
+  "A5020213915": {
+    "Name": "Hugo Asselin",
+    "total_new": "1",
+    "publications": {
+      "W7111244756": {
+        "title": "Key challenges of community forestry implementation in the Democratic Republic of Congo: A stakeholders' perspective analysis",
+        "year": "2026-11-12",
+        "publisher": "Forest Policy and Economics",
+        "author": "Prince Baraka Lucungu, Hugo Asselin, C\u00e9dric Vermeulen, G\u00e9ant Chuma Basimine, Narayan Dhital, Jean Semeki Ngabinzeke, Jean-Paul Kibambe Lubamba, Kaki Mokuba H\u00e9ritier, Raymond Samndong, Christian Mwemezi Ngangura, Cuma Mushagalusa Fid\u00e8le, Th\u00e9ophile Gata Dikulukila, Damase Phambu Khasa",
+        "url": "https://doi.org/10.1016/j.forpol.2026.103961",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1016/j.forpol.2026.103961",
+        "created": "2025-12-10"
+      }
+    }
+  }
+}
