@@ -2095,7 +2095,7 @@
   },
   "A5008255694": {
     "Name": "M\u00e9lanie Courtot",
-    "total_publications": "9",
+    "total_publications": "10",
     "publications": {
       "W7221750456": {
         "title": "Voices from contributors to Cell Genomics",
@@ -2204,6 +2204,18 @@
         "type": "preprint",
         "doi": "10.64898/2025.12.11.693290",
         "created": "2025-12-12"
+      },
+      "W4413639891": {
+        "title": "LLM-based clinical data extraction for a large cancer registry, the Ontario Hereditary Cancer Research Network",
+        "year": "2026-11-06",
+        "publisher": "JAMIA Open",
+        "author": "Andr\u00e9s Melani, Pratham Hemlani, Jochen Weile, Elif Tuzlali, Sarah Ridd, Brandon Chan, Lauren K Hughes, Kathy Chun, Harriet E. Feilotter, Daria Grafodatskaya, Jordan P. Lerner\u2010Ellis, Laila Cigana Schenkel, Amanda Smith, Andrea K. Vaags, Hong Wang, Raymond H. Kim, Lincoln David Stein, Benjamin Haibe\u2010Kains, M\u00e9lanie Courtot",
+        "url": "https://doi.org/10.1093/jamiaopen/ooag227",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1093/jamiaopen/ooag227",
+        "created": "2025-10-10"
       }
     }
   },
@@ -3564,7 +3576,7 @@
   },
   "A5051428361": {
     "Name": "Thea Van Rossum",
-    "total_publications": "5",
+    "total_publications": "6",
     "publications": {
       "W4416704622": {
         "title": "metaTraits: a large-scale integration of microbial phenotypic trait information",
@@ -3625,6 +3637,18 @@
         "type": "dataset",
         "doi": "10.5281/zenodo.24198235",
         "created": "2026-11-14"
+      },
+      "W4401594263": {
+        "title": "Refined enterotyping reveals dysbiosis in global fecal metagenomes",
+        "year": "2026-11-30",
+        "publisher": "Microbiome",
+        "author": "Marisa Isabell Keller, Suguru Nishijima, Daniel Podlesny, Chan Yeong Kim, Shahriyar Mahdi Robbani, Christian Schudoma, Anthony Fullam, Jonas Schiller, Ivica Letuni\u0107, Wasiu A. Akanni, Askarbek N Orakov, Thomas Schmidt, Federico Marotta, Anja Telzerow, Di\u00ebnty H. M. Hazenbrink, Rajna Hercog, Stefanie E. Kandels-Lewis, Robert Schierwagen, Sabine Klein, Maximilian Joseph Brol, Wen Gu, Frank Erhard Uschner, Maria Papp, Wim Laleman, Debbie Lindsay Shawcross, Minneke J. Conraad, Rajiv Jalan, Katrine Holtz Thorhauge, Stine Johansen, Maja Thiele, Aleksander Krag, Jonel Trebicka, Michael Kuhn, Thea Van Rossum, Peer Bork",
+        "url": "https://doi.org/10.1186/s40168-026-02531-5",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1186/s40168-026-02531-5",
+        "created": "2024-08-15"
       }
     }
   },
@@ -3780,7 +3804,7 @@
   },
   "A5044801271": {
     "Name": "Robert Michael McKay",
-    "total_publications": "17",
+    "total_publications": "18",
     "publications": {
       "W7226032269": {
         "title": "Spatiotemporal Variability in Wastewater-Derived Carbapenem-Resistance Genes from Diverse Municipal Sources in the Laurentian Great Lakes Catchment",
@@ -3985,6 +4009,18 @@
         "type": "article",
         "doi": "10.1029/2026ef009213",
         "created": "2026-11-05"
+      },
+      "W7241628699": {
+        "title": "Building a microbiome: temporal community assembly in a newly constructed Lake Erie aquarium",
+        "year": "2026-11-30",
+        "publisher": "Microbiology Resource Announcements",
+        "author": "Katelyn M. Brown, Mark J. Rozmarynowycz, Dylan R. Cronin, Jay Hemdal, Robert Michael L. McKay",
+        "url": "https://doi.org/10.1128/mra.00852-26",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1128/mra.00852-26",
+        "created": "2026-12-01"
       }
     }
   },
@@ -5130,7 +5166,7 @@
   },
   "A5067717492": {
     "Name": "B. Jesse Shapiro",
-    "total_publications": "14",
+    "total_publications": "15",
     "publications": {
       "W4415354832": {
         "title": "Industrialization drives convergent microbiome and host physiological shifts in the human metaorganism",
@@ -5299,6 +5335,18 @@
         "type": "article",
         "doi": "10.1128/mbio.02654-25",
         "created": "2025-12-09"
+      },
+      "W7241625766": {
+        "title": "Electroactive Pathway Activation by Zero-Valent Iron Promotes Syntrophic Acetate Oxidation and DIET in Low-Temperature Anaerobic Digestion",
+        "year": "2026-11-30",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Chenxiao Liu, Patrick Lypaczewski, Ju\u2010Ling Liu, Jiannis Ragoussis, B. Jesse Shapiro, Dominic Frigon",
+        "url": "https://doi.org/10.64898/2026.11.27.769773",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2026.11.27.769773",
+        "created": "2026-12-01"
       }
     }
   },
@@ -5688,7 +5736,7 @@
   },
   "A5044600248": {
     "Name": "Jiannis Ragoussis",
-    "total_publications": "19",
+    "total_publications": "20",
     "publications": {
       "W7214607018": {
         "title": "Immunophenotyping of CD8+ T Cells in Classical Hodgkin Lymphoma Reveals a Shift toward Intermediate Exhaustion Following PD-1 Blockade",
@@ -5917,6 +5965,18 @@
         "type": "preprint",
         "doi": "10.64898/2026.11.23.767908",
         "created": "2026-11-25"
+      },
+      "W7241625766": {
+        "title": "Electroactive Pathway Activation by Zero-Valent Iron Promotes Syntrophic Acetate Oxidation and DIET in Low-Temperature Anaerobic Digestion",
+        "year": "2026-11-30",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Chenxiao Liu, Patrick Lypaczewski, Ju\u2010Ling Liu, Jiannis Ragoussis, B. Jesse Shapiro, Dominic Frigon",
+        "url": "https://doi.org/10.64898/2026.11.27.769773",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2026.11.27.769773",
+        "created": "2026-12-01"
       }
     }
   },
@@ -6744,7 +6804,7 @@
   },
   "A5044052313": {
     "Name": "Dominic Frigon",
-    "total_publications": "3",
+    "total_publications": "4",
     "publications": {
       "W7167796195": {
         "title": "A Framework for Antimicrobial Resistance Risk Assessment, Monitoring, and Risk-Reduction Practices along the Reused Water\u2013Soil\u2013Crop\u2013Human Continuum",
@@ -6781,6 +6841,18 @@
         "type": "preprint",
         "doi": "10.64898/2026.11.24.768983",
         "created": "2026-11-28"
+      },
+      "W7241625766": {
+        "title": "Electroactive Pathway Activation by Zero-Valent Iron Promotes Syntrophic Acetate Oxidation and DIET in Low-Temperature Anaerobic Digestion",
+        "year": "2026-11-30",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Chenxiao Liu, Patrick Lypaczewski, Ju\u2010Ling Liu, Jiannis Ragoussis, B. Jesse Shapiro, Dominic Frigon",
+        "url": "https://doi.org/10.64898/2026.11.27.769773",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2026.11.27.769773",
+        "created": "2026-12-01"
       }
     }
   },
