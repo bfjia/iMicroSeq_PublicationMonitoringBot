@@ -1,73 +1,55 @@
 {
-  "A5008255694": {
-    "Name": "M\u00e9lanie Courtot",
+  "A5062115118": {
+    "Name": "Herman W. Barkema",
     "total_new": "1",
     "publications": {
-      "W4413639891": {
-        "title": "LLM-based clinical data extraction for a large cancer registry, the Ontario Hereditary Cancer Research Network",
-        "year": "2026-11-06",
-        "publisher": "JAMIA Open",
-        "author": "Andr\u00e9s Melani, Pratham Hemlani, Jochen Weile, Elif Tuzlali, Sarah Ridd, Brandon Chan, Lauren K Hughes, Kathy Chun, Harriet E. Feilotter, Daria Grafodatskaya, Jordan P. Lerner\u2010Ellis, Laila Cigana Schenkel, Amanda Smith, Andrea K. Vaags, Hong Wang, Raymond H. Kim, Lincoln David Stein, Benjamin Haibe\u2010Kains, M\u00e9lanie Courtot",
-        "url": "https://doi.org/10.1093/jamiaopen/ooag227",
-        "firstOrLast": true,
+      "W7242084266": {
+        "title": "Temporal cluster of Campylobacter ureolyticus bloodstream infections in Calgary Zone hospitalized patients, March 2025",
+        "year": "2026-12-01",
+        "publisher": "Open Forum Infectious Diseases",
+        "author": "R. Benson Weyant, Deirdre L. Church, Tarah Lynch, Jacinda Sartison, Gwynne Rees, Victoria Gill, Suzanne Gavet, Herman Wildrik Barkema, Diego B. N\u00f3brega, Craig Pearce, Christopher Lata, Oscar E. Larios, Andrew S. Daly, Ahsan M. Chaudhry, Monica Modi, John Maynard Conly",
+        "url": "https://doi.org/10.1093/ofid/ofag633.493",
+        "firstOrLast": false,
         "datasource": "OpenAlex",
-        "type": "article",
-        "doi": "10.1093/jamiaopen/ooag227",
-        "created": "2025-10-10"
+        "type": "conference-abstract",
+        "doi": "10.1093/ofid/ofag633.493",
+        "created": "2026-12-03"
       }
     }
   },
-  "A5051428361": {
-    "Name": "Thea Van Rossum",
+  "A5015254879": {
+    "Name": "Diego Borin Nobrega",
     "total_new": "1",
     "publications": {
-      "W4401594263": {
-        "title": "Refined enterotyping reveals dysbiosis in global fecal metagenomes",
-        "year": "2026-11-30",
-        "publisher": "Microbiome",
-        "author": "Marisa Isabell Keller, Suguru Nishijima, Daniel Podlesny, Chan Yeong Kim, Shahriyar Mahdi Robbani, Christian Schudoma, Anthony Fullam, Jonas Schiller, Ivica Letuni\u0107, Wasiu A. Akanni, Askarbek N Orakov, Thomas Schmidt, Federico Marotta, Anja Telzerow, Di\u00ebnty H. M. Hazenbrink, Rajna Hercog, Stefanie E. Kandels-Lewis, Robert Schierwagen, Sabine Klein, Maximilian Joseph Brol, Wen Gu, Frank Erhard Uschner, Maria Papp, Wim Laleman, Debbie Lindsay Shawcross, Minneke J. Conraad, Rajiv Jalan, Katrine Holtz Thorhauge, Stine Johansen, Maja Thiele, Aleksander Krag, Jonel Trebicka, Michael Kuhn, Thea Van Rossum, Peer Bork",
-        "url": "https://doi.org/10.1186/s40168-026-02531-5",
+      "W7242084266": {
+        "title": "Temporal cluster of Campylobacter ureolyticus bloodstream infections in Calgary Zone hospitalized patients, March 2025",
+        "year": "2026-12-01",
+        "publisher": "Open Forum Infectious Diseases",
+        "author": "R. Benson Weyant, Deirdre L. Church, Tarah Lynch, Jacinda Sartison, Gwynne Rees, Victoria Gill, Suzanne Gavet, Herman Wildrik Barkema, Diego B. N\u00f3brega, Craig Pearce, Christopher Lata, Oscar E. Larios, Andrew S. Daly, Ahsan M. Chaudhry, Monica Modi, John Maynard Conly",
+        "url": "https://doi.org/10.1093/ofid/ofag633.493",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "conference-abstract",
+        "doi": "10.1093/ofid/ofag633.493",
+        "created": "2026-12-03"
+      }
+    }
+  },
+  "A5034701753": {
+    "Name": "Doug Manuel",
+    "total_new": "1",
+    "publications": {
+      "W7242004645": {
+        "title": "Predicting 30-day mortality after a hospital transfer for long-term care residents",
+        "year": "2026-12-01",
+        "publisher": "BMC Geriatrics",
+        "author": "Christina Y Yin, Robert Talarico, Jackie Kierulf, Colleen Webber, Steven Hawken, Aliza Moledina, Douglas G. Manuel, Amy T. Hsu, Peter Tanuseputro, Celeste Fung, Sharon Kaasalainen, Frank Molnar, Sandy Shamon, Paul Everett Ronksley, Daniel I. McIsaac, Daniel M. Kobewka",
+        "url": "https://doi.org/10.1186/s12877-026-08675-1",
         "firstOrLast": false,
         "datasource": "OpenAlex",
         "type": "article",
-        "doi": "10.1186/s40168-026-02531-5",
-        "created": "2024-08-15"
-      }
-    }
-  },
-  "A5044801271": {
-    "Name": "Robert Michael McKay",
-    "total_new": "1",
-    "publications": {
-      "W7241628699": {
-        "title": "Building a microbiome: temporal community assembly in a newly constructed Lake Erie aquarium",
-        "year": "2026-11-30",
-        "publisher": "Microbiology Resource Announcements",
-        "author": "Katelyn M. Brown, Mark J. Rozmarynowycz, Dylan R. Cronin, Jay Hemdal, Robert Michael L. McKay",
-        "url": "https://doi.org/10.1128/mra.00852-26",
-        "firstOrLast": true,
-        "datasource": "OpenAlex",
-        "type": "article",
-        "doi": "10.1128/mra.00852-26",
-        "created": "2026-12-01"
-      }
-    }
-  },
-  "A5067717492": {
-    "Name": "B. Jesse Shapiro",
-    "total_new": "1",
-    "publications": {
-      "W7241625766": {
-        "title": "Electroactive Pathway Activation by Zero-Valent Iron Promotes Syntrophic Acetate Oxidation and DIET in Low-Temperature Anaerobic Digestion",
-        "year": "2026-11-30",
-        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
-        "author": "Chenxiao Liu, Patrick Lypaczewski, Ju\u2010Ling Liu, Jiannis Ragoussis, B. Jesse Shapiro, Dominic Frigon",
-        "url": "https://doi.org/10.64898/2026.11.27.769773",
-        "firstOrLast": false,
-        "datasource": "OpenAlex",
-        "type": "preprint",
-        "doi": "10.64898/2026.11.27.769773",
-        "created": "2026-12-01"
+        "doi": "10.1186/s12877-026-08675-1",
+        "created": "2026-12-02"
       }
     }
   },
@@ -75,35 +57,35 @@
     "Name": "Jiannis Ragoussis",
     "total_new": "1",
     "publications": {
-      "W7241625766": {
-        "title": "Electroactive Pathway Activation by Zero-Valent Iron Promotes Syntrophic Acetate Oxidation and DIET in Low-Temperature Anaerobic Digestion",
-        "year": "2026-11-30",
-        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
-        "author": "Chenxiao Liu, Patrick Lypaczewski, Ju\u2010Ling Liu, Jiannis Ragoussis, B. Jesse Shapiro, Dominic Frigon",
-        "url": "https://doi.org/10.64898/2026.11.27.769773",
+      "W7242281528": {
+        "title": "Molecular HLA incompatibility and antibody-mediated-rejection: nested case-control studies from multicenter cohorts",
+        "year": "2026-12-02",
+        "publisher": "Frontiers in Immunology",
+        "author": "Edden Gitelman, Alexia Della Vecchia, Samuel El Bouza\u00efdi Tiali, Roy Nitulescu, H\u00e9lo\u00efse Cardinal, Sacha A. De Serres, Lynne Sen\u00e9cal, Claude Daniel, Chee Loong Saw, \u00c9ric Wagner, Sarah Julia Reiling, Yoko Nishizawa, Jihoon Lim, Pierre Olivier Fiset, Paul A. Keown, Jiannis Ragoussis, Ruth Sapir\u2010Pichhadze",
+        "url": "https://doi.org/10.3389/fimmu.2026.1986910",
         "firstOrLast": false,
         "datasource": "OpenAlex",
-        "type": "preprint",
-        "doi": "10.64898/2026.11.27.769773",
-        "created": "2026-12-01"
+        "type": "article",
+        "doi": "10.3389/fimmu.2026.1986910",
+        "created": "2026-12-03"
       }
     }
   },
-  "A5044052313": {
-    "Name": "Dominic Frigon",
+  "A5051594885": {
+    "Name": "Finlay Maguire",
     "total_new": "1",
     "publications": {
-      "W7241625766": {
-        "title": "Electroactive Pathway Activation by Zero-Valent Iron Promotes Syntrophic Acetate Oxidation and DIET in Low-Temperature Anaerobic Digestion",
-        "year": "2026-11-30",
-        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
-        "author": "Chenxiao Liu, Patrick Lypaczewski, Ju\u2010Ling Liu, Jiannis Ragoussis, B. Jesse Shapiro, Dominic Frigon",
-        "url": "https://doi.org/10.64898/2026.11.27.769773",
-        "firstOrLast": true,
+      "W7241990154": {
+        "title": "Operationalizing equity in pathogen genomic data sharing",
+        "year": "2026-12-01",
+        "publisher": "Bulletin of the World Health Organization",
+        "author": "Diya Uberoi, Ashwin Budden, Charlotte Barclay, David Bujold, Anja Bedeker, Deborah Gleeson, Yann Joly, Nishan Katuwal, Gerald Owen Schaefer, Mercury Shitindo, Emily Smith, Ma\u2019n H. Zawati, G\u00fcltekin \u00dcnal, Emma Griffiths, Finlay Maguire, Dianne Nicol",
+        "url": "https://doi.org/10.2471/blt.25.295479",
+        "firstOrLast": false,
         "datasource": "OpenAlex",
-        "type": "preprint",
-        "doi": "10.64898/2026.11.27.769773",
-        "created": "2026-12-01"
+        "type": "article",
+        "doi": "10.2471/blt.25.295479",
+        "created": "2026-12-02"
       }
     }
   }
