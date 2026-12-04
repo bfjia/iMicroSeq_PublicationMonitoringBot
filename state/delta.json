@@ -1,91 +1,91 @@
 {
-  "A5062115118": {
-    "Name": "Herman W. Barkema",
+  "A5063583896": {
+    "Name": "Michael Parkins",
     "total_new": "1",
     "publications": {
-      "W7242084266": {
-        "title": "Temporal cluster of Campylobacter ureolyticus bloodstream infections in Calgary Zone hospitalized patients, March 2025",
-        "year": "2026-12-01",
-        "publisher": "Open Forum Infectious Diseases",
-        "author": "R. Benson Weyant, Deirdre L. Church, Tarah Lynch, Jacinda Sartison, Gwynne Rees, Victoria Gill, Suzanne Gavet, Herman Wildrik Barkema, Diego B. N\u00f3brega, Craig Pearce, Christopher Lata, Oscar E. Larios, Andrew S. Daly, Ahsan M. Chaudhry, Monica Modi, John Maynard Conly",
-        "url": "https://doi.org/10.1093/ofid/ofag633.493",
-        "firstOrLast": false,
-        "datasource": "OpenAlex",
-        "type": "conference-abstract",
-        "doi": "10.1093/ofid/ofag633.493",
-        "created": "2026-12-03"
-      }
-    }
-  },
-  "A5015254879": {
-    "Name": "Diego Borin Nobrega",
-    "total_new": "1",
-    "publications": {
-      "W7242084266": {
-        "title": "Temporal cluster of Campylobacter ureolyticus bloodstream infections in Calgary Zone hospitalized patients, March 2025",
-        "year": "2026-12-01",
-        "publisher": "Open Forum Infectious Diseases",
-        "author": "R. Benson Weyant, Deirdre L. Church, Tarah Lynch, Jacinda Sartison, Gwynne Rees, Victoria Gill, Suzanne Gavet, Herman Wildrik Barkema, Diego B. N\u00f3brega, Craig Pearce, Christopher Lata, Oscar E. Larios, Andrew S. Daly, Ahsan M. Chaudhry, Monica Modi, John Maynard Conly",
-        "url": "https://doi.org/10.1093/ofid/ofag633.493",
-        "firstOrLast": false,
-        "datasource": "OpenAlex",
-        "type": "conference-abstract",
-        "doi": "10.1093/ofid/ofag633.493",
-        "created": "2026-12-03"
-      }
-    }
-  },
-  "A5034701753": {
-    "Name": "Doug Manuel",
-    "total_new": "1",
-    "publications": {
-      "W7242004645": {
-        "title": "Predicting 30-day mortality after a hospital transfer for long-term care residents",
-        "year": "2026-12-01",
-        "publisher": "BMC Geriatrics",
-        "author": "Christina Y Yin, Robert Talarico, Jackie Kierulf, Colleen Webber, Steven Hawken, Aliza Moledina, Douglas G. Manuel, Amy T. Hsu, Peter Tanuseputro, Celeste Fung, Sharon Kaasalainen, Frank Molnar, Sandy Shamon, Paul Everett Ronksley, Daniel I. McIsaac, Daniel M. Kobewka",
-        "url": "https://doi.org/10.1186/s12877-026-08675-1",
+      "W7242483441": {
+        "title": "Uncovering Epidemiological Pattern of Enterovirus D-68 Circulating in Alberta, Canada using Wastewater-Based Surveillance",
+        "year": "2026-12-03",
+        "publisher": "Emerging Microbes & Infections",
+        "author": "Judy Qiu, Eileen Tang, Bonita Lee, Tiejun Gao, Linnet Immaraj, Amy Guo, Rundong Jiang, Mathew Diggle, Graham A. Tipples, Aleksandra Stojic, David Marchant, Casey R. J. Hubert, Michael D. Parkins, Xiaoli Pang",
+        "url": "https://doi.org/10.1080/22221751.2026.2774564",
         "firstOrLast": false,
         "datasource": "OpenAlex",
         "type": "article",
-        "doi": "10.1186/s12877-026-08675-1",
-        "created": "2026-12-02"
+        "doi": "10.1080/22221751.2026.2774564",
+        "created": "2026-12-04"
       }
     }
   },
-  "A5044600248": {
-    "Name": "Jiannis Ragoussis",
+  "A5042633786": {
+    "Name": "Tim A. McAllister",
     "total_new": "1",
     "publications": {
-      "W7242281528": {
-        "title": "Molecular HLA incompatibility and antibody-mediated-rejection: nested case-control studies from multicenter cohorts",
-        "year": "2026-12-02",
-        "publisher": "Frontiers in Immunology",
-        "author": "Edden Gitelman, Alexia Della Vecchia, Samuel El Bouza\u00efdi Tiali, Roy Nitulescu, H\u00e9lo\u00efse Cardinal, Sacha A. De Serres, Lynne Sen\u00e9cal, Claude Daniel, Chee Loong Saw, \u00c9ric Wagner, Sarah Julia Reiling, Yoko Nishizawa, Jihoon Lim, Pierre Olivier Fiset, Paul A. Keown, Jiannis Ragoussis, Ruth Sapir\u2010Pichhadze",
-        "url": "https://doi.org/10.3389/fimmu.2026.1986910",
+      "W7242447067": {
+        "title": "Culture-enriched metagenomics recovers a novel, high-quality bacterial genome catalog and a host-linked virome of the cultivable bovine rumen microbiome",
+        "year": "2026-12-03",
+        "publisher": "Research Square",
+        "author": "A S M Zisanur Rahman, Larissa Scott, Arezoo Alizadeh, Robert J. Gruninger, Tim Angus McAllister, Le Luo Guan, Hooman Derakhshani",
+        "url": "https://doi.org/10.21203/rs.3.rs-11948902/v1",
         "firstOrLast": false,
         "datasource": "OpenAlex",
-        "type": "article",
-        "doi": "10.3389/fimmu.2026.1986910",
-        "created": "2026-12-03"
+        "type": "preprint",
+        "doi": "10.21203/rs.3.rs-11948902/v1",
+        "created": "2026-12-04"
       }
     }
   },
-  "A5051594885": {
-    "Name": "Finlay Maguire",
+  "A5008255694": {
+    "Name": "M\u00e9lanie Courtot",
     "total_new": "1",
     "publications": {
-      "W7241990154": {
-        "title": "Operationalizing equity in pathogen genomic data sharing",
-        "year": "2026-12-01",
-        "publisher": "Bulletin of the World Health Organization",
-        "author": "Diya Uberoi, Ashwin Budden, Charlotte Barclay, David Bujold, Anja Bedeker, Deborah Gleeson, Yann Joly, Nishan Katuwal, Gerald Owen Schaefer, Mercury Shitindo, Emily Smith, Ma\u2019n H. Zawati, G\u00fcltekin \u00dcnal, Emma Griffiths, Finlay Maguire, Dianne Nicol",
-        "url": "https://doi.org/10.2471/blt.25.295479",
+      "W7242455823": {
+        "title": "Data from: LLM-based clinical data extraction for a large cancer registry, the Ontario Hereditary Cancer Research Network (OHCRN)",
+        "year": "2026-11-23",
+        "publisher": "DRYAD",
+        "author": "Andr\u00e9s Melani, Jochen Weile, Pratham Hemlani, Elif Tuzlali, Sarah Ridd, Brandon Chan, Lauren K. Hughes, Kathy Chun, Harriet E. Feilotter, Daria Grafodatskaya, Jordan P. Lerner\u2010Ellis, Laila Cigana Schenkel, Amanda Smith, Andrea K. Vaags, Hong Wang, Raymond Kim, Lincoln Stein, Benjamin Haibe-Kains, M\u00e9lanie Courtot",
+        "url": "https://doi.org/10.5061/dryad.7sqv9s590",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "dataset",
+        "doi": "10.5061/dryad.7sqv9s590",
+        "created": "2026-12-04"
+      }
+    }
+  },
+  "A5029134801": {
+    "Name": "Casey Hubert",
+    "total_new": "1",
+    "publications": {
+      "W7242483441": {
+        "title": "Uncovering Epidemiological Pattern of Enterovirus D-68 Circulating in Alberta, Canada using Wastewater-Based Surveillance",
+        "year": "2026-12-03",
+        "publisher": "Emerging Microbes & Infections",
+        "author": "Judy Qiu, Eileen Tang, Bonita Lee, Tiejun Gao, Linnet Immaraj, Amy Guo, Rundong Jiang, Mathew Diggle, Graham A. Tipples, Aleksandra Stojic, David Marchant, Casey R. J. Hubert, Michael D. Parkins, Xiaoli Pang",
+        "url": "https://doi.org/10.1080/22221751.2026.2774564",
         "firstOrLast": false,
         "datasource": "OpenAlex",
         "type": "article",
-        "doi": "10.2471/blt.25.295479",
-        "created": "2026-12-02"
+        "doi": "10.1080/22221751.2026.2774564",
+        "created": "2026-12-04"
+      }
+    }
+  },
+  "A5128958200": {
+    "Name": "Casey Hubert",
+    "total_new": "1",
+    "publications": {
+      "W7242530283": {
+        "title": "Uncovering Epidemiological Pattern of Enterovirus D-68 Circulating in Alberta, Canada using Wastewater-Based Surveillance",
+        "year": "2026-12-03",
+        "publisher": "Figshare",
+        "author": "Judy Qiu, Eileen Tang, Bonita Lee, Tiejun Gao, Linnet Immaraj, Amy Guo, Rundong Jiang, Mathew Diggle, Graham A. Tipples, Aleksandra Stojic, David Marchant, Casey Hubert, Michael Parkins, Xiaoli Pang",
+        "url": "https://doi.org/10.6084/m9.figshare.35206020",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.6084/m9.figshare.35206020",
+        "created": "2026-12-04"
       }
     }
   }
