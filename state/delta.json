@@ -1,91 +1,19 @@
 {
-  "A5063583896": {
-    "Name": "Michael Parkins",
-    "total_new": "1",
-    "publications": {
-      "W7242483441": {
-        "title": "Uncovering Epidemiological Pattern of Enterovirus D-68 Circulating in Alberta, Canada using Wastewater-Based Surveillance",
-        "year": "2026-12-03",
-        "publisher": "Emerging Microbes & Infections",
-        "author": "Judy Qiu, Eileen Tang, Bonita Lee, Tiejun Gao, Linnet Immaraj, Amy Guo, Rundong Jiang, Mathew Diggle, Graham A. Tipples, Aleksandra Stojic, David Marchant, Casey R. J. Hubert, Michael D. Parkins, Xiaoli Pang",
-        "url": "https://doi.org/10.1080/22221751.2026.2774564",
-        "firstOrLast": false,
-        "datasource": "OpenAlex",
-        "type": "article",
-        "doi": "10.1080/22221751.2026.2774564",
-        "created": "2026-12-04"
-      }
-    }
-  },
   "A5042633786": {
     "Name": "Tim A. McAllister",
     "total_new": "1",
     "publications": {
-      "W7242447067": {
-        "title": "Culture-enriched metagenomics recovers a novel, high-quality bacterial genome catalog and a host-linked virome of the cultivable bovine rumen microbiome",
-        "year": "2026-12-03",
-        "publisher": "Research Square",
-        "author": "A S M Zisanur Rahman, Larissa Scott, Arezoo Alizadeh, Robert J. Gruninger, Tim Angus McAllister, Le Luo Guan, Hooman Derakhshani",
-        "url": "https://doi.org/10.21203/rs.3.rs-11948902/v1",
-        "firstOrLast": false,
-        "datasource": "OpenAlex",
-        "type": "preprint",
-        "doi": "10.21203/rs.3.rs-11948902/v1",
-        "created": "2026-12-04"
-      }
-    }
-  },
-  "A5008255694": {
-    "Name": "M\u00e9lanie Courtot",
-    "total_new": "1",
-    "publications": {
-      "W7242455823": {
-        "title": "Data from: LLM-based clinical data extraction for a large cancer registry, the Ontario Hereditary Cancer Research Network (OHCRN)",
-        "year": "2026-11-23",
-        "publisher": "DRYAD",
-        "author": "Andr\u00e9s Melani, Jochen Weile, Pratham Hemlani, Elif Tuzlali, Sarah Ridd, Brandon Chan, Lauren K. Hughes, Kathy Chun, Harriet E. Feilotter, Daria Grafodatskaya, Jordan P. Lerner\u2010Ellis, Laila Cigana Schenkel, Amanda Smith, Andrea K. Vaags, Hong Wang, Raymond Kim, Lincoln Stein, Benjamin Haibe-Kains, M\u00e9lanie Courtot",
-        "url": "https://doi.org/10.5061/dryad.7sqv9s590",
-        "firstOrLast": true,
-        "datasource": "OpenAlex",
-        "type": "dataset",
-        "doi": "10.5061/dryad.7sqv9s590",
-        "created": "2026-12-04"
-      }
-    }
-  },
-  "A5029134801": {
-    "Name": "Casey Hubert",
-    "total_new": "1",
-    "publications": {
-      "W7242483441": {
-        "title": "Uncovering Epidemiological Pattern of Enterovirus D-68 Circulating in Alberta, Canada using Wastewater-Based Surveillance",
-        "year": "2026-12-03",
-        "publisher": "Emerging Microbes & Infections",
-        "author": "Judy Qiu, Eileen Tang, Bonita Lee, Tiejun Gao, Linnet Immaraj, Amy Guo, Rundong Jiang, Mathew Diggle, Graham A. Tipples, Aleksandra Stojic, David Marchant, Casey R. J. Hubert, Michael D. Parkins, Xiaoli Pang",
-        "url": "https://doi.org/10.1080/22221751.2026.2774564",
+      "W7242621543": {
+        "title": "Characterization of a Microbial Consortium Capable of Degrading Deoxynivalenol (DON), and Citrobacter freundii 27-C as the Active Agent",
+        "year": "2026-12-04",
+        "publisher": "Toxins",
+        "author": "Emmanuel W. Bumunang, Srinivas Sura, Vin\u00edcius Silva Castro, Kim Stanford, Matthew Waldner, Robert J. Gruninger, Yuxi Wang, Tim Angus McAllister, Trevor W. Alexander",
+        "url": "https://doi.org/10.3390/toxins18120529",
         "firstOrLast": false,
         "datasource": "OpenAlex",
         "type": "article",
-        "doi": "10.1080/22221751.2026.2774564",
-        "created": "2026-12-04"
-      }
-    }
-  },
-  "A5128958200": {
-    "Name": "Casey Hubert",
-    "total_new": "1",
-    "publications": {
-      "W7242530283": {
-        "title": "Uncovering Epidemiological Pattern of Enterovirus D-68 Circulating in Alberta, Canada using Wastewater-Based Surveillance",
-        "year": "2026-12-03",
-        "publisher": "Figshare",
-        "author": "Judy Qiu, Eileen Tang, Bonita Lee, Tiejun Gao, Linnet Immaraj, Amy Guo, Rundong Jiang, Mathew Diggle, Graham A. Tipples, Aleksandra Stojic, David Marchant, Casey Hubert, Michael Parkins, Xiaoli Pang",
-        "url": "https://doi.org/10.6084/m9.figshare.35206020",
-        "firstOrLast": false,
-        "datasource": "OpenAlex",
-        "type": "article",
-        "doi": "10.6084/m9.figshare.35206020",
-        "created": "2026-12-04"
+        "doi": "10.3390/toxins18120529",
+        "created": "2026-12-05"
       }
     }
   }

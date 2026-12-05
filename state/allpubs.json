@@ -1345,7 +1345,7 @@
   },
   "A5042633786": {
     "Name": "Tim A. McAllister",
-    "total_publications": "41",
+    "total_publications": "42",
     "publications": {
       "W7221010631": {
         "title": "Draft genome sequences of Bibersteinia trehalosi isolates from western Canadian feedlot cattle",
@@ -1838,6 +1838,18 @@
         "type": "preprint",
         "doi": "10.21203/rs.3.rs-11948902/v1",
         "created": "2026-12-04"
+      },
+      "W7242621543": {
+        "title": "Characterization of a Microbial Consortium Capable of Degrading Deoxynivalenol (DON), and Citrobacter freundii 27-C as the Active Agent",
+        "year": "2026-12-04",
+        "publisher": "Toxins",
+        "author": "Emmanuel W. Bumunang, Srinivas Sura, Vin\u00edcius Silva Castro, Kim Stanford, Matthew Waldner, Robert J. Gruninger, Yuxi Wang, Tim Angus McAllister, Trevor W. Alexander",
+        "url": "https://doi.org/10.3390/toxins18120529",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.3390/toxins18120529",
+        "created": "2026-12-05"
       }
     }
   },
