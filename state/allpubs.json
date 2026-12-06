@@ -4098,7 +4098,7 @@
   },
   "A5062115118": {
     "Name": "Herman W. Barkema",
-    "total_publications": "29",
+    "total_publications": "30",
     "publications": {
       "W7221170214": {
         "title": "Bayesian estimation of true herd-level prevalence and spatial distribution of Salmonella Dublin-seropositive dairy herds in Alberta, Canada",
@@ -4447,6 +4447,18 @@
         "type": "conference-abstract",
         "doi": "10.1093/ofid/ofag633.493",
         "created": "2026-12-03"
+      },
+      "W7164491729": {
+        "title": "Limited evidence for associations between non-aureus staphylococci and mammaliicocci species and mastitis severity, parity, or days in milk in a convenience sample of 28 Chinese dairy herds",
+        "year": "2026-06-12",
+        "publisher": "Figshare",
+        "author": "Xiaoping Li, Tao Zhou, Baoling Zhang, Herman Wildrik Barkema, Diego B. Nobrega, John Patrick Kastelic, Bo Han, Jian Gao",
+        "url": "https://doi.org/10.6084/m9.figshare.32655279",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.6084/m9.figshare.32655279",
+        "created": "2026-06-13"
       }
     }
   },
