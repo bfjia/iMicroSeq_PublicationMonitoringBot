@@ -1,1 +1,20 @@
-{}
+{
+  "A5058760354": {
+    "Name": "Melissa L Perreault",
+    "total_new": "1",
+    "publications": {
+      "W7247583534": {
+        "title": "Prefrontal cortical EphA2 receptor activation drives female-biased behavioural, cellular and circuit changes associated with depression",
+        "year": "2026-12-06",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Rachel-Karson Th\u00e9riault, Marina Wakid, Andr\u00e9 Moreira Pessoni, Joshua D. Manduca, Talen C. Mueller, Evan T Spangenberg, Agostino Bordignon, Caitlin J. Nolan, Jasmin Lalonde, Beno\u00eet Labont\u00e9, Naguib Mechawar, Ian C. Tobias, Melissa L. Perreault",
+        "url": "https://doi.org/10.64898/2026.12.06.771702",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2026.12.06.771702",
+        "created": "2026-12-08"
+      }
+    }
+  }
+}
