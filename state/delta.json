@@ -1,19 +1,73 @@
 {
-  "A5058760354": {
-    "Name": "Melissa L Perreault",
+  "A5047911076": {
+    "Name": "Guillaume Bourque",
     "total_new": "1",
     "publications": {
-      "W7247583534": {
-        "title": "Prefrontal cortical EphA2 receptor activation drives female-biased behavioural, cellular and circuit changes associated with depression",
-        "year": "2026-12-06",
-        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
-        "author": "Rachel-Karson Th\u00e9riault, Marina Wakid, Andr\u00e9 Moreira Pessoni, Joshua D. Manduca, Talen C. Mueller, Evan T Spangenberg, Agostino Bordignon, Caitlin J. Nolan, Jasmin Lalonde, Beno\u00eet Labont\u00e9, Naguib Mechawar, Ian C. Tobias, Melissa L. Perreault",
-        "url": "https://doi.org/10.64898/2026.12.06.771702",
+      "W7248802914": {
+        "title": "Beacon",
+        "year": "2026-11-30",
+        "publisher": null,
+        "author": "Global Alliance for Genomics and Health, Michael Baudis, Jordi Rambla, Dixie Baker, Tim Beck, Sergi Beltran, Guillaume Bourque, Michael Brudno, David Bujold, Salvador Capella-Guti\u00e9rrez, Knox Carey, Miro Cupak, Joaqu\u00edn Dopazo, Marc Fiume, Paul Flicek, Lauren Fromont, Gw\u00eanlyn Glusman, Melissa Anne Haendel, Dean M. Hartley, Sumit Jamuar, Saumya Jamuar, Patrick Magee, Alice Mann, Mamana Mbiyavanga, Arshiya Merchant, Jean Muller, Heimo Muoller, Rahel Paloots, Augusto Rendon, Manuel Rueda, Babita Singh, Dylan Spalding, Morris A. Swertz, Susheel Varma, Colin Veal, Brian Walsh, Christina Yung, Joeri van der Velde",
+        "url": "https://doi.org/10.59756/b-v9-9z31g",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "standard",
+        "doi": "10.59756/b-v9-9z31g",
+        "created": "2026-12-09"
+      }
+    }
+  },
+  "A5034701753": {
+    "Name": "Doug Manuel",
+    "total_new": "1",
+    "publications": {
+      "W7248784077": {
+        "title": "A nine year investigation of population-level health care utilization in the 12-months following an emergency department encounter for sexual assault in a universal health care system",
+        "year": "2026-12-08",
+        "publisher": "BMC Public Health",
+        "author": "Katherine A. Muldoon, Hailey Mitchell, Robert Talarico, Heidi Illingworth, Kari Sampsel, Douglas G. Manuel",
+        "url": "https://doi.org/10.1186/s12889-026-29708-9",
         "firstOrLast": true,
         "datasource": "OpenAlex",
-        "type": "preprint",
-        "doi": "10.64898/2026.12.06.771702",
-        "created": "2026-12-08"
+        "type": "article",
+        "doi": "10.1186/s12889-026-29708-9",
+        "created": "2026-12-09"
+      }
+    }
+  },
+  "A5063083987": {
+    "Name": "Rob Beiko",
+    "total_new": "1",
+    "publications": {
+      "W7248869409": {
+        "title": "Current Microbiome Measurement Methods and Perspectives on Their Application to Microbiome Stewardship",
+        "year": "2026-12-08",
+        "publisher": "Sustainable Microbiology",
+        "author": "Zhongzhi Sun, Justine W. Debelius, Kieran C. O\u2019Doherty, Suzanne Lynn Ishaq, Monica Alvaro-Fuss, Robert Gerald Beiko",
+        "url": "https://doi.org/10.1093/sumbio/qvag061",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1093/sumbio/qvag061",
+        "created": "2026-12-09"
+      }
+    }
+  },
+  "A5011981202": {
+    "Name": "Marc-Andr\u00e9 Langlois",
+    "total_new": "1",
+    "publications": {
+      "W7248832708": {
+        "title": "Perinatal SARS-CoV-2 transmission after COVID-19 In Pregnancy: A Prospective Cohort Study",
+        "year": "2026-12-08",
+        "publisher": "The Journal of Infectious Diseases",
+        "author": "Darine El\u2010Cha\u00e2r, Malia S. Q. Murphy, Alysha L. J. Dingwall\u2010Harvey, Sheryll Dimanlig-Cruz, Stephanie T Boyd, Ruth Rennicks White, Romina Fakhraei, Kathryn M. Denize, Corey R. Arnold, Heather Walker, Marilyn Whelan, Isabelle Boucoiran, Jason C. Brophy, D. William Cameron, Deshayne B. Fell, Mark C. Walker, Dina El-Demellawy, Sylvie Girard, Barbra de Vrijer, Martin Pelchat, Marc\u2010Andr\u00e9 Langlois, COPE Network, Shannon A. Bainbridge, Jon Barrett, Howard Berger, Jocelynn Cook, Sheri Douglas, Jessica Dy, Laura Gaudet, Stephanie Palerme, Isabelle Boucoiran, Michaeline McGuinty, Elad Mei\u2010Dan, Sarah McDonald, Andr\u00e9 Laroche, Rosemary LaRose, Sarah Lawrence, Katherine A. Muldoon, John Snelgrove, Ann Sprague",
+        "url": "https://doi.org/10.1093/infdis/jiag593",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1093/infdis/jiag593",
+        "created": "2026-12-09"
       }
     }
   }

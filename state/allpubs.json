@@ -811,7 +811,7 @@
   },
   "A5028360618": {
     "Name": "Ayush Kumar",
-    "total_publications": "13",
+    "total_publications": "14",
     "publications": {
       "W7224557236": {
         "title": "Comparative genomic analysis for selected members of the Ophiostomatales: insights into biosynthetic gene clusters and CAZymes",
@@ -968,6 +968,18 @@
         "type": "preprint",
         "doi": "10.64898/2026.11.23.768654",
         "created": "2026-11-26"
+      },
+      "W7248797051": {
+        "title": "Awareness and Perceptions of Primary Caregivers toward Unintentional Childhood Injury",
+        "year": "2026-11-28",
+        "publisher": "Adolescencia e Saude",
+        "author": "Jyoti Bala, Mahak Singh Nehra, Ashutosh Sharma, Vishan Swaroop, Ayush Kumar, Bandana Thakur, Braj Kishor, Kumar Gaurav",
+        "url": "https://doi.org/10.67440/ahj.v21i13s.4020",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.67440/ahj.v21i13s.4020",
+        "created": "2026-12-09"
       }
     }
   },
@@ -2509,7 +2521,7 @@
   },
   "A5047911076": {
     "Name": "Guillaume Bourque",
-    "total_publications": "21",
+    "total_publications": "22",
     "publications": {
       "W4415023122": {
         "title": "Long-read sequencing reveals telomere inheritance patterns from human trios",
@@ -2762,6 +2774,18 @@
         "type": "preprint",
         "doi": "10.64898/2026.11.24.768960",
         "created": "2026-11-26"
+      },
+      "W7248802914": {
+        "title": "Beacon",
+        "year": "2026-11-30",
+        "publisher": null,
+        "author": "Global Alliance for Genomics and Health, Michael Baudis, Jordi Rambla, Dixie Baker, Tim Beck, Sergi Beltran, Guillaume Bourque, Michael Brudno, David Bujold, Salvador Capella-Guti\u00e9rrez, Knox Carey, Miro Cupak, Joaqu\u00edn Dopazo, Marc Fiume, Paul Flicek, Lauren Fromont, Gw\u00eanlyn Glusman, Melissa Anne Haendel, Dean M. Hartley, Sumit Jamuar, Saumya Jamuar, Patrick Magee, Alice Mann, Mamana Mbiyavanga, Arshiya Merchant, Jean Muller, Heimo Muoller, Rahel Paloots, Augusto Rendon, Manuel Rueda, Babita Singh, Dylan Spalding, Morris A. Swertz, Susheel Varma, Colin Veal, Brian Walsh, Christina Yung, Joeri van der Velde",
+        "url": "https://doi.org/10.59756/b-v9-9z31g",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "standard",
+        "doi": "10.59756/b-v9-9z31g",
+        "created": "2026-12-09"
       }
     }
   },
@@ -5460,7 +5484,7 @@
   },
   "A5034701753": {
     "Name": "Doug Manuel",
-    "total_publications": "21",
+    "total_publications": "22",
     "publications": {
       "W7212754274": {
         "title": "COMPASS I: Near-term artificial intelligence capabilities and project ideas for primary care from a modified virtual nominal group technique study (Preprint)",
@@ -5713,6 +5737,18 @@
         "type": "article",
         "doi": "10.1186/s12877-026-08675-1",
         "created": "2026-12-02"
+      },
+      "W7248784077": {
+        "title": "A nine year investigation of population-level health care utilization in the 12-months following an emergency department encounter for sexual assault in a universal health care system",
+        "year": "2026-12-08",
+        "publisher": "BMC Public Health",
+        "author": "Katherine A. Muldoon, Hailey Mitchell, Robert Talarico, Heidi Illingworth, Kari Sampsel, Douglas G. Manuel",
+        "url": "https://doi.org/10.1186/s12889-026-29708-9",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1186/s12889-026-29708-9",
+        "created": "2026-12-09"
       }
     }
   },
@@ -6168,7 +6204,7 @@
   },
   "A5063083987": {
     "Name": "Rob Beiko",
-    "total_publications": "11",
+    "total_publications": "12",
     "publications": {
       "W7225124747": {
         "title": "Seasonal and Environmental Influences on Microbial Community Dynamics in the Dunk River Watershed, Prince Edward Island, Canada",
@@ -6301,12 +6337,24 @@
         "type": "preprint",
         "doi": "10.2139/ssrn.7615935",
         "created": "2026-10-16"
+      },
+      "W7248869409": {
+        "title": "Current Microbiome Measurement Methods and Perspectives on Their Application to Microbiome Stewardship",
+        "year": "2026-12-08",
+        "publisher": "Sustainable Microbiology",
+        "author": "Zhongzhi Sun, Justine W. Debelius, Kieran C. O\u2019Doherty, Suzanne Lynn Ishaq, Monica Alvaro-Fuss, Robert Gerald Beiko",
+        "url": "https://doi.org/10.1093/sumbio/qvag061",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1093/sumbio/qvag061",
+        "created": "2026-12-09"
       }
     }
   },
   "A5011981202": {
     "Name": "Marc-Andr\u00e9 Langlois",
-    "total_publications": "11",
+    "total_publications": "12",
     "publications": {
       "W7140357130": {
         "title": "The human gut microbiome primes fever after vaccination",
@@ -6439,6 +6487,18 @@
         "type": "article",
         "doi": "10.1016/j.vaccine.2026.129361",
         "created": "2026-11-27"
+      },
+      "W7248832708": {
+        "title": "Perinatal SARS-CoV-2 transmission after COVID-19 In Pregnancy: A Prospective Cohort Study",
+        "year": "2026-12-08",
+        "publisher": "The Journal of Infectious Diseases",
+        "author": "Darine El\u2010Cha\u00e2r, Malia S. Q. Murphy, Alysha L. J. Dingwall\u2010Harvey, Sheryll Dimanlig-Cruz, Stephanie T Boyd, Ruth Rennicks White, Romina Fakhraei, Kathryn M. Denize, Corey R. Arnold, Heather Walker, Marilyn Whelan, Isabelle Boucoiran, Jason C. Brophy, D. William Cameron, Deshayne B. Fell, Mark C. Walker, Dina El-Demellawy, Sylvie Girard, Barbra de Vrijer, Martin Pelchat, Marc\u2010Andr\u00e9 Langlois, COPE Network, Shannon A. Bainbridge, Jon Barrett, Howard Berger, Jocelynn Cook, Sheri Douglas, Jessica Dy, Laura Gaudet, Stephanie Palerme, Isabelle Boucoiran, Michaeline McGuinty, Elad Mei\u2010Dan, Sarah McDonald, Andr\u00e9 Laroche, Rosemary LaRose, Sarah Lawrence, Katherine A. Muldoon, John Snelgrove, Ann Sprague",
+        "url": "https://doi.org/10.1093/infdis/jiag593",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1093/infdis/jiag593",
+        "created": "2026-12-09"
       }
     }
   },
