@@ -1357,7 +1357,7 @@
   },
   "A5042633786": {
     "Name": "Tim A. McAllister",
-    "total_publications": "42",
+    "total_publications": "43",
     "publications": {
       "W7221010631": {
         "title": "Draft genome sequences of Bibersteinia trehalosi isolates from western Canadian feedlot cattle",
@@ -1862,6 +1862,18 @@
         "type": "article",
         "doi": "10.3390/toxins18120529",
         "created": "2026-12-05"
+      },
+      "W7249696188": {
+        "title": "The impact of growth stage on selected bioactive compound contents in two fenugreek (Trigonella foenum-graecum L.) varieties, 'AC Tristar' and 'AC Amber'",
+        "year": "2026-12-09",
+        "publisher": "Canadian Journal of Plant Science",
+        "author": "Ali S. Sabra, Champa P. Wijekoon, Hari P. Poudel, Tim Angus McAllister, Yuxi Wang",
+        "url": "https://doi.org/10.1139/cjps-2026-0083",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1139/cjps-2026-0083",
+        "created": "2026-12-10"
       }
     }
   },
@@ -8148,7 +8160,7 @@
   },
   "A5020213915": {
     "Name": "Hugo Asselin",
-    "total_publications": "23",
+    "total_publications": "24",
     "publications": {
       "W7225157540": {
         "title": "Planning under uncertainty: Explaining divergences between planned and harvested areas in Qu\u00e9bec\u2019s public forests (1999\u20132013)",
@@ -8425,6 +8437,18 @@
         "type": "article",
         "doi": "10.1016/j.forpol.2026.103961",
         "created": "2025-12-10"
+      },
+      "W7249620528": {
+        "title": "New additions to the flora of Nepal: Pilea melastomoides (Poir.) Wedd. and Lecanthus petelotii var. corniculatus C.J.Chen (Urticaceae)",
+        "year": "2026-12-09",
+        "publisher": "Global Biodiversity Information Facility",
+        "author": "Ajay Neupane, Roshan Shah, Girija Ghimire, Shyam Sharan Shrestha, Sangeeta Rajbhandary, Hugo Asselin, Yadav Uprety",
+        "url": "https://doi.org/10.15468/3y7arq",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "dataset",
+        "doi": "10.15468/3y7arq",
+        "created": "2026-12-10"
       }
     }
   },

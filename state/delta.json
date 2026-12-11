@@ -1,73 +1,37 @@
 {
-  "A5047911076": {
-    "Name": "Guillaume Bourque",
+  "A5042633786": {
+    "Name": "Tim A. McAllister",
     "total_new": "1",
     "publications": {
-      "W7248802914": {
-        "title": "Beacon",
-        "year": "2026-11-30",
-        "publisher": null,
-        "author": "Global Alliance for Genomics and Health, Michael Baudis, Jordi Rambla, Dixie Baker, Tim Beck, Sergi Beltran, Guillaume Bourque, Michael Brudno, David Bujold, Salvador Capella-Guti\u00e9rrez, Knox Carey, Miro Cupak, Joaqu\u00edn Dopazo, Marc Fiume, Paul Flicek, Lauren Fromont, Gw\u00eanlyn Glusman, Melissa Anne Haendel, Dean M. Hartley, Sumit Jamuar, Saumya Jamuar, Patrick Magee, Alice Mann, Mamana Mbiyavanga, Arshiya Merchant, Jean Muller, Heimo Muoller, Rahel Paloots, Augusto Rendon, Manuel Rueda, Babita Singh, Dylan Spalding, Morris A. Swertz, Susheel Varma, Colin Veal, Brian Walsh, Christina Yung, Joeri van der Velde",
-        "url": "https://doi.org/10.59756/b-v9-9z31g",
-        "firstOrLast": false,
-        "datasource": "OpenAlex",
-        "type": "standard",
-        "doi": "10.59756/b-v9-9z31g",
-        "created": "2026-12-09"
-      }
-    }
-  },
-  "A5034701753": {
-    "Name": "Doug Manuel",
-    "total_new": "1",
-    "publications": {
-      "W7248784077": {
-        "title": "A nine year investigation of population-level health care utilization in the 12-months following an emergency department encounter for sexual assault in a universal health care system",
-        "year": "2026-12-08",
-        "publisher": "BMC Public Health",
-        "author": "Katherine A. Muldoon, Hailey Mitchell, Robert Talarico, Heidi Illingworth, Kari Sampsel, Douglas G. Manuel",
-        "url": "https://doi.org/10.1186/s12889-026-29708-9",
-        "firstOrLast": true,
-        "datasource": "OpenAlex",
-        "type": "article",
-        "doi": "10.1186/s12889-026-29708-9",
-        "created": "2026-12-09"
-      }
-    }
-  },
-  "A5063083987": {
-    "Name": "Rob Beiko",
-    "total_new": "1",
-    "publications": {
-      "W7248869409": {
-        "title": "Current Microbiome Measurement Methods and Perspectives on Their Application to Microbiome Stewardship",
-        "year": "2026-12-08",
-        "publisher": "Sustainable Microbiology",
-        "author": "Zhongzhi Sun, Justine W. Debelius, Kieran C. O\u2019Doherty, Suzanne Lynn Ishaq, Monica Alvaro-Fuss, Robert Gerald Beiko",
-        "url": "https://doi.org/10.1093/sumbio/qvag061",
-        "firstOrLast": true,
-        "datasource": "OpenAlex",
-        "type": "article",
-        "doi": "10.1093/sumbio/qvag061",
-        "created": "2026-12-09"
-      }
-    }
-  },
-  "A5011981202": {
-    "Name": "Marc-Andr\u00e9 Langlois",
-    "total_new": "1",
-    "publications": {
-      "W7248832708": {
-        "title": "Perinatal SARS-CoV-2 transmission after COVID-19 In Pregnancy: A Prospective Cohort Study",
-        "year": "2026-12-08",
-        "publisher": "The Journal of Infectious Diseases",
-        "author": "Darine El\u2010Cha\u00e2r, Malia S. Q. Murphy, Alysha L. J. Dingwall\u2010Harvey, Sheryll Dimanlig-Cruz, Stephanie T Boyd, Ruth Rennicks White, Romina Fakhraei, Kathryn M. Denize, Corey R. Arnold, Heather Walker, Marilyn Whelan, Isabelle Boucoiran, Jason C. Brophy, D. William Cameron, Deshayne B. Fell, Mark C. Walker, Dina El-Demellawy, Sylvie Girard, Barbra de Vrijer, Martin Pelchat, Marc\u2010Andr\u00e9 Langlois, COPE Network, Shannon A. Bainbridge, Jon Barrett, Howard Berger, Jocelynn Cook, Sheri Douglas, Jessica Dy, Laura Gaudet, Stephanie Palerme, Isabelle Boucoiran, Michaeline McGuinty, Elad Mei\u2010Dan, Sarah McDonald, Andr\u00e9 Laroche, Rosemary LaRose, Sarah Lawrence, Katherine A. Muldoon, John Snelgrove, Ann Sprague",
-        "url": "https://doi.org/10.1093/infdis/jiag593",
+      "W7249696188": {
+        "title": "The impact of growth stage on selected bioactive compound contents in two fenugreek (Trigonella foenum-graecum L.) varieties, 'AC Tristar' and 'AC Amber'",
+        "year": "2026-12-09",
+        "publisher": "Canadian Journal of Plant Science",
+        "author": "Ali S. Sabra, Champa P. Wijekoon, Hari P. Poudel, Tim Angus McAllister, Yuxi Wang",
+        "url": "https://doi.org/10.1139/cjps-2026-0083",
         "firstOrLast": false,
         "datasource": "OpenAlex",
         "type": "article",
-        "doi": "10.1093/infdis/jiag593",
-        "created": "2026-12-09"
+        "doi": "10.1139/cjps-2026-0083",
+        "created": "2026-12-10"
+      }
+    }
+  },
+  "A5020213915": {
+    "Name": "Hugo Asselin",
+    "total_new": "1",
+    "publications": {
+      "W7249620528": {
+        "title": "New additions to the flora of Nepal: Pilea melastomoides (Poir.) Wedd. and Lecanthus petelotii var. corniculatus C.J.Chen (Urticaceae)",
+        "year": "2026-12-09",
+        "publisher": "Global Biodiversity Information Facility",
+        "author": "Ajay Neupane, Roshan Shah, Girija Ghimire, Shyam Sharan Shrestha, Sangeeta Rajbhandary, Hugo Asselin, Yadav Uprety",
+        "url": "https://doi.org/10.15468/3y7arq",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "dataset",
+        "doi": "10.15468/3y7arq",
+        "created": "2026-12-10"
       }
     }
   }
