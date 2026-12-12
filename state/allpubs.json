@@ -1099,7 +1099,7 @@
   },
   "A5079694314": {
     "Name": "Natalie C Knox",
-    "total_publications": "11",
+    "total_publications": "12",
     "publications": {
       "W7214007804": {
         "title": "Wastewater Surveillance to Track Resurgent Measles Outbreak, Ontario, Canada, 2025",
@@ -1232,6 +1232,18 @@
         "type": "article",
         "doi": "10.1016/j.msard.2026.108023",
         "created": "2026-10-27"
+      },
+      "W4394019797": {
+        "title": "A Bayesian factor analysis model for high-dimensional microbiome count data",
+        "year": "2026-10-12",
+        "publisher": "AStA Advances in Statistical Analysis",
+        "author": "Isma\u00efla Ba, Maxime Turgeon, Simona Veniamin, Juan Joel, Richard Miller, Morag Graham, Christine Bonner, Charles Noah Bernstein, Douglas Lorne Arnold, Amit Bar\u2010Or, Ruth Ann Marrie, Julia O\u2019Mahony, E. Ann Yeh, Brenda Banwell, Emmanuelle L. Waubant, Natalie Knox, Gary Van Domselaar, Ali Mirza, Heather Armstrong, Saman Muthukumarana, Kevin McGregor",
+        "url": "https://doi.org/10.1007/s10182-026-00569-2",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1007/s10182-026-00569-2",
+        "created": "2024-04-07"
       }
     }
   },
@@ -7584,7 +7596,7 @@
   },
   "A5008793716": {
     "Name": "Gary Van Domselaar",
-    "total_publications": "6",
+    "total_publications": "7",
     "publications": {
       "W7167131380": {
         "title": "Investigating the mobility and host range of mobile genetic elements harbouring antimicrobial resistance genes in enterococci",
@@ -7657,6 +7669,18 @@
         "type": "article",
         "doi": "10.1016/j.msard.2026.108023",
         "created": "2026-10-27"
+      },
+      "W4394019797": {
+        "title": "A Bayesian factor analysis model for high-dimensional microbiome count data",
+        "year": "2026-10-12",
+        "publisher": "AStA Advances in Statistical Analysis",
+        "author": "Isma\u00efla Ba, Maxime Turgeon, Simona Veniamin, Juan Joel, Richard Miller, Morag Graham, Christine Bonner, Charles Noah Bernstein, Douglas Lorne Arnold, Amit Bar\u2010Or, Ruth Ann Marrie, Julia O\u2019Mahony, E. Ann Yeh, Brenda Banwell, Emmanuelle L. Waubant, Natalie Knox, Gary Van Domselaar, Ali Mirza, Heather Armstrong, Saman Muthukumarana, Kevin McGregor",
+        "url": "https://doi.org/10.1007/s10182-026-00569-2",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1007/s10182-026-00569-2",
+        "created": "2024-04-07"
       }
     }
   },

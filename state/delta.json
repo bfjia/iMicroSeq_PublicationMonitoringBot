@@ -1,37 +1,37 @@
 {
-  "A5042633786": {
-    "Name": "Tim A. McAllister",
+  "A5079694314": {
+    "Name": "Natalie C Knox",
     "total_new": "1",
     "publications": {
-      "W7249696188": {
-        "title": "The impact of growth stage on selected bioactive compound contents in two fenugreek (Trigonella foenum-graecum L.) varieties, 'AC Tristar' and 'AC Amber'",
-        "year": "2026-12-09",
-        "publisher": "Canadian Journal of Plant Science",
-        "author": "Ali S. Sabra, Champa P. Wijekoon, Hari P. Poudel, Tim Angus McAllister, Yuxi Wang",
-        "url": "https://doi.org/10.1139/cjps-2026-0083",
+      "W4394019797": {
+        "title": "A Bayesian factor analysis model for high-dimensional microbiome count data",
+        "year": "2026-10-12",
+        "publisher": "AStA Advances in Statistical Analysis",
+        "author": "Isma\u00efla Ba, Maxime Turgeon, Simona Veniamin, Juan Joel, Richard Miller, Morag Graham, Christine Bonner, Charles Noah Bernstein, Douglas Lorne Arnold, Amit Bar\u2010Or, Ruth Ann Marrie, Julia O\u2019Mahony, E. Ann Yeh, Brenda Banwell, Emmanuelle L. Waubant, Natalie Knox, Gary Van Domselaar, Ali Mirza, Heather Armstrong, Saman Muthukumarana, Kevin McGregor",
+        "url": "https://doi.org/10.1007/s10182-026-00569-2",
         "firstOrLast": false,
         "datasource": "OpenAlex",
         "type": "article",
-        "doi": "10.1139/cjps-2026-0083",
-        "created": "2026-12-10"
+        "doi": "10.1007/s10182-026-00569-2",
+        "created": "2024-04-07"
       }
     }
   },
-  "A5020213915": {
-    "Name": "Hugo Asselin",
+  "A5008793716": {
+    "Name": "Gary Van Domselaar",
     "total_new": "1",
     "publications": {
-      "W7249620528": {
-        "title": "New additions to the flora of Nepal: Pilea melastomoides (Poir.) Wedd. and Lecanthus petelotii var. corniculatus C.J.Chen (Urticaceae)",
-        "year": "2026-12-09",
-        "publisher": "Global Biodiversity Information Facility",
-        "author": "Ajay Neupane, Roshan Shah, Girija Ghimire, Shyam Sharan Shrestha, Sangeeta Rajbhandary, Hugo Asselin, Yadav Uprety",
-        "url": "https://doi.org/10.15468/3y7arq",
+      "W4394019797": {
+        "title": "A Bayesian factor analysis model for high-dimensional microbiome count data",
+        "year": "2026-10-12",
+        "publisher": "AStA Advances in Statistical Analysis",
+        "author": "Isma\u00efla Ba, Maxime Turgeon, Simona Veniamin, Juan Joel, Richard Miller, Morag Graham, Christine Bonner, Charles Noah Bernstein, Douglas Lorne Arnold, Amit Bar\u2010Or, Ruth Ann Marrie, Julia O\u2019Mahony, E. Ann Yeh, Brenda Banwell, Emmanuelle L. Waubant, Natalie Knox, Gary Van Domselaar, Ali Mirza, Heather Armstrong, Saman Muthukumarana, Kevin McGregor",
+        "url": "https://doi.org/10.1007/s10182-026-00569-2",
         "firstOrLast": false,
         "datasource": "OpenAlex",
-        "type": "dataset",
-        "doi": "10.15468/3y7arq",
-        "created": "2026-12-10"
+        "type": "article",
+        "doi": "10.1007/s10182-026-00569-2",
+        "created": "2024-04-07"
       }
     }
   }
