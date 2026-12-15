@@ -625,7 +625,7 @@
   },
   "A5021286386": {
     "Name": "Lawrence Goodridge",
-    "total_publications": "15",
+    "total_publications": "16",
     "publications": {
       "W7214007804": {
         "title": "Wastewater Surveillance to Track Resurgent Measles Outbreak, Ontario, Canada, 2025",
@@ -806,6 +806,18 @@
         "type": "article",
         "doi": "10.14745/ccdr.v52i11a06",
         "created": "2026-11-13"
+      },
+      "W7252229755": {
+        "title": "Two draft genome sequences of Salmonella enterica serovar Cologne isolated from poultry feed in South Africa",
+        "year": "2026-12-14",
+        "publisher": "Microbiology Resource Announcements",
+        "author": "Musafiri Karama, Elly Masitha, Opeyemi Uwangbaoje Lawal, Valeria R. Parreira, Mitra Soni, Yanhong Chen, Beniamino Terzo Cenci-Goga, Mogaugedi N. Malahlela, Janita Greyling, Fran\u00e7ois\u2010Xavier Weill, Lawrence D. Goodridge",
+        "url": "https://doi.org/10.1128/mra.00741-26",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1128/mra.00741-26",
+        "created": "2026-12-15"
       }
     }
   },
@@ -2167,7 +2179,7 @@
   },
   "A5008255694": {
     "Name": "M\u00e9lanie Courtot",
-    "total_publications": "11",
+    "total_publications": "12",
     "publications": {
       "W7221750456": {
         "title": "Voices from contributors to Cell Genomics",
@@ -2300,6 +2312,18 @@
         "type": "dataset",
         "doi": "10.5061/dryad.7sqv9s590",
         "created": "2026-12-04"
+      },
+      "W7251896211": {
+        "title": "Using GPT-5.1 to Automate the Generation of Lay Summaries for Cancer Publications: Human-centric Quantitative and Qualitative Evaluation (Preprint)",
+        "year": "2026-12-11",
+        "publisher": null,
+        "author": "Tianxin Yu, Xiaosheng Sun, Emma Purdie, Jochen Weile, Diana Lemaire, Robin Haw, M\u00e9lanie Courtot",
+        "url": "https://doi.org/10.2196/preprints.119017",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.2196/preprints.119017",
+        "created": "2026-12-15"
       }
     }
   },
@@ -4146,7 +4170,7 @@
   },
   "A5062115118": {
     "Name": "Herman W. Barkema",
-    "total_publications": "30",
+    "total_publications": "31",
     "publications": {
       "W7221170214": {
         "title": "Bayesian estimation of true herd-level prevalence and spatial distribution of Salmonella Dublin-seropositive dairy herds in Alberta, Canada",
@@ -4507,12 +4531,24 @@
         "type": "article",
         "doi": "10.6084/m9.figshare.32655279",
         "created": "2026-06-13"
+      },
+      "W7251651834": {
+        "title": "Implementing Selective Dry Cow Therapy in Large Commercial Dairy Herds in China: Field Evidence from Low Bulk Tank SCC Herds",
+        "year": "2026-12-14",
+        "publisher": "Antibiotics",
+        "author": "Yindi Xiong, Junjie Zhang, Xiaoliang Wu, Naren Tunala, Jian Gao, Diego B. N\u00f3brega, John Patrick Kastelic, Herman Wildrik Barkema",
+        "url": "https://doi.org/10.3390/antibiotics15121275",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.3390/antibiotics15121275",
+        "created": "2026-12-15"
       }
     }
   },
   "A5015254879": {
     "Name": "Diego Borin Nobrega",
-    "total_publications": "19",
+    "total_publications": "20",
     "publications": {
       "W7225151416": {
         "title": "Temporal Trends and Associations of Antimicrobial Use and Resistance in Enterococcus Species From Broiler Farms in Canada",
@@ -4741,6 +4777,18 @@
         "type": "conference-abstract",
         "doi": "10.1093/ofid/ofag633.493",
         "created": "2026-12-03"
+      },
+      "W7251651834": {
+        "title": "Implementing Selective Dry Cow Therapy in Large Commercial Dairy Herds in China: Field Evidence from Low Bulk Tank SCC Herds",
+        "year": "2026-12-14",
+        "publisher": "Antibiotics",
+        "author": "Yindi Xiong, Junjie Zhang, Xiaoliang Wu, Naren Tunala, Jian Gao, Diego B. N\u00f3brega, John Patrick Kastelic, Herman Wildrik Barkema",
+        "url": "https://doi.org/10.3390/antibiotics15121275",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.3390/antibiotics15121275",
+        "created": "2026-12-15"
       }
     }
   },
@@ -6240,7 +6288,7 @@
   },
   "A5063083987": {
     "Name": "Rob Beiko",
-    "total_publications": "12",
+    "total_publications": "13",
     "publications": {
       "W7225124747": {
         "title": "Seasonal and Environmental Influences on Microbial Community Dynamics in the Dunk River Watershed, Prince Edward Island, Canada",
@@ -6385,6 +6433,18 @@
         "type": "article",
         "doi": "10.1093/sumbio/qvag061",
         "created": "2026-12-09"
+      },
+      "W7251519554": {
+        "title": "Relationships between frailty, age, and the gut bacterial microbiome in a long-term care facility in Nova Scotia, Canada",
+        "year": "2026-12-13",
+        "publisher": "Gut Microbes Reports",
+        "author": "Akhilesh Dhanani, Monica Alvaro-Fuss, Zhongzhi Sun, Finlay Maguire, Olga Theou, Kenneth J. Rockwood, Robert Gerald Beiko",
+        "url": "https://doi.org/10.1080/29933935.2026.2776719",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1080/29933935.2026.2776719",
+        "created": "2026-12-14"
       }
     }
   },
@@ -6738,7 +6798,7 @@
   },
   "A5051594885": {
     "Name": "Finlay Maguire",
-    "total_publications": "14",
+    "total_publications": "15",
     "publications": {
       "W7223851100": {
         "title": "Influenza A virus H5Nx genotypes assigned by genetic similarity are incongruent with global phylogenies",
@@ -6907,6 +6967,18 @@
         "type": "article",
         "doi": "10.2471/blt.25.295479",
         "created": "2026-12-02"
+      },
+      "W7251519554": {
+        "title": "Relationships between frailty, age, and the gut bacterial microbiome in a long-term care facility in Nova Scotia, Canada",
+        "year": "2026-12-13",
+        "publisher": "Gut Microbes Reports",
+        "author": "Akhilesh Dhanani, Monica Alvaro-Fuss, Zhongzhi Sun, Finlay Maguire, Olga Theou, Kenneth J. Rockwood, Robert Gerald Beiko",
+        "url": "https://doi.org/10.1080/29933935.2026.2776719",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1080/29933935.2026.2776719",
+        "created": "2026-12-14"
       }
     }
   },

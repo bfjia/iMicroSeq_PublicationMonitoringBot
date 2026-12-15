@@ -1,1 +1,110 @@
-{}
+{
+  "A5021286386": {
+    "Name": "Lawrence Goodridge",
+    "total_new": "1",
+    "publications": {
+      "W7252229755": {
+        "title": "Two draft genome sequences of Salmonella enterica serovar Cologne isolated from poultry feed in South Africa",
+        "year": "2026-12-14",
+        "publisher": "Microbiology Resource Announcements",
+        "author": "Musafiri Karama, Elly Masitha, Opeyemi Uwangbaoje Lawal, Valeria R. Parreira, Mitra Soni, Yanhong Chen, Beniamino Terzo Cenci-Goga, Mogaugedi N. Malahlela, Janita Greyling, Fran\u00e7ois\u2010Xavier Weill, Lawrence D. Goodridge",
+        "url": "https://doi.org/10.1128/mra.00741-26",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1128/mra.00741-26",
+        "created": "2026-12-15"
+      }
+    }
+  },
+  "A5008255694": {
+    "Name": "M\u00e9lanie Courtot",
+    "total_new": "1",
+    "publications": {
+      "W7251896211": {
+        "title": "Using GPT-5.1 to Automate the Generation of Lay Summaries for Cancer Publications: Human-centric Quantitative and Qualitative Evaluation (Preprint)",
+        "year": "2026-12-11",
+        "publisher": null,
+        "author": "Tianxin Yu, Xiaosheng Sun, Emma Purdie, Jochen Weile, Diana Lemaire, Robin Haw, M\u00e9lanie Courtot",
+        "url": "https://doi.org/10.2196/preprints.119017",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.2196/preprints.119017",
+        "created": "2026-12-15"
+      }
+    }
+  },
+  "A5062115118": {
+    "Name": "Herman W. Barkema",
+    "total_new": "1",
+    "publications": {
+      "W7251651834": {
+        "title": "Implementing Selective Dry Cow Therapy in Large Commercial Dairy Herds in China: Field Evidence from Low Bulk Tank SCC Herds",
+        "year": "2026-12-14",
+        "publisher": "Antibiotics",
+        "author": "Yindi Xiong, Junjie Zhang, Xiaoliang Wu, Naren Tunala, Jian Gao, Diego B. N\u00f3brega, John Patrick Kastelic, Herman Wildrik Barkema",
+        "url": "https://doi.org/10.3390/antibiotics15121275",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.3390/antibiotics15121275",
+        "created": "2026-12-15"
+      }
+    }
+  },
+  "A5015254879": {
+    "Name": "Diego Borin Nobrega",
+    "total_new": "1",
+    "publications": {
+      "W7251651834": {
+        "title": "Implementing Selective Dry Cow Therapy in Large Commercial Dairy Herds in China: Field Evidence from Low Bulk Tank SCC Herds",
+        "year": "2026-12-14",
+        "publisher": "Antibiotics",
+        "author": "Yindi Xiong, Junjie Zhang, Xiaoliang Wu, Naren Tunala, Jian Gao, Diego B. N\u00f3brega, John Patrick Kastelic, Herman Wildrik Barkema",
+        "url": "https://doi.org/10.3390/antibiotics15121275",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.3390/antibiotics15121275",
+        "created": "2026-12-15"
+      }
+    }
+  },
+  "A5063083987": {
+    "Name": "Rob Beiko",
+    "total_new": "1",
+    "publications": {
+      "W7251519554": {
+        "title": "Relationships between frailty, age, and the gut bacterial microbiome in a long-term care facility in Nova Scotia, Canada",
+        "year": "2026-12-13",
+        "publisher": "Gut Microbes Reports",
+        "author": "Akhilesh Dhanani, Monica Alvaro-Fuss, Zhongzhi Sun, Finlay Maguire, Olga Theou, Kenneth J. Rockwood, Robert Gerald Beiko",
+        "url": "https://doi.org/10.1080/29933935.2026.2776719",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1080/29933935.2026.2776719",
+        "created": "2026-12-14"
+      }
+    }
+  },
+  "A5051594885": {
+    "Name": "Finlay Maguire",
+    "total_new": "1",
+    "publications": {
+      "W7251519554": {
+        "title": "Relationships between frailty, age, and the gut bacterial microbiome in a long-term care facility in Nova Scotia, Canada",
+        "year": "2026-12-13",
+        "publisher": "Gut Microbes Reports",
+        "author": "Akhilesh Dhanani, Monica Alvaro-Fuss, Zhongzhi Sun, Finlay Maguire, Olga Theou, Kenneth J. Rockwood, Robert Gerald Beiko",
+        "url": "https://doi.org/10.1080/29933935.2026.2776719",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1080/29933935.2026.2776719",
+        "created": "2026-12-14"
+      }
+    }
+  }
+}
