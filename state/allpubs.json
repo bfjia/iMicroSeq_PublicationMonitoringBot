@@ -3972,7 +3972,7 @@
   },
   "A5044801271": {
     "Name": "Robert Michael McKay",
-    "total_publications": "18",
+    "total_publications": "19",
     "publications": {
       "W7226032269": {
         "title": "Spatiotemporal Variability in Wastewater-Derived Carbapenem-Resistance Genes from Diverse Municipal Sources in the Laurentian Great Lakes Catchment",
@@ -4189,6 +4189,18 @@
         "type": "article",
         "doi": "10.1128/mra.00852-26",
         "created": "2026-12-01"
+      },
+      "W7116864773": {
+        "title": "Amplicon sequencing of ice and water phytoplankton and bacterial communities during an extreme winter in a central Canadian great lake",
+        "year": "2025-12-23",
+        "publisher": "Microbiology Resource Announcements",
+        "author": "Mark J. Rozmarynowycz, Katelyn M. Brown, Josiah D. Gantz, Richard E. Lee, Arthur Zastepa, Sue B. Watson, Robert Michael L. McKay",
+        "url": "https://doi.org/10.1128/mra.01232-25",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1128/mra.01232-25",
+        "created": "2025-12-23"
       }
     }
   },
