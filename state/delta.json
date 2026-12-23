@@ -1,1 +1,86 @@
-{}
+{
+  "A5042633786": {
+    "Name": "Tim A. McAllister",
+    "total_new": "1",
+    "publications": {
+      "W7253968627": {
+        "title": "Rewilded cattle adapt to a browser-grazer lifestyle through microbiome plasticity",
+        "year": "2026-12-22",
+        "publisher": "Nature Communications",
+        "author": "Jeffrey P. Tingley, Thea Os Andersen, Kristin E. Low, Liam Mihalynuk, Shawn Quick, Deb Masso, Xiaohui Xing, Nic Jujihara, Emily Knudson-Goerner, N. Hanna, Leeann Klassen, Ianina Altshuler, Changxi Li, Greta Reintjes, Stephanie Amelia Terry, Tony Montina, Tim Angus McAllister, Trushar R. Patel, A.B. Boraston, Live Heldal Hagen, Phillip Byron Pope, D. Wade Abbott",
+        "url": "https://doi.org/10.1038/s41467-026-81255-4",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1038/s41467-026-81255-4",
+        "created": "2026-12-23"
+      }
+    }
+  },
+  "A5054521581": {
+    "Name": "R. Eric Collins",
+    "total_new": "2",
+    "publications": {
+      "W7225236472": {
+        "title": "Metagenome-assembled genomes reveal water-mass-associated distribution ecotypes of marine Archaea in the Western Arctic Ocean",
+        "year": "2026-11-03",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Kari Green, Roy Eric Collins",
+        "url": "https://doi.org/10.64898/2026.11.02.763590",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2026.11.02.763590",
+        "created": "2026-11-05"
+      },
+      "W7225264334": {
+        "title": "Proteomic signatures of cold adaptation and sponge host adaptation in marine Archaea",
+        "year": "2026-11-03",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Kari Green, Roy Eric Collins",
+        "url": "https://doi.org/10.64898/2026.11.02.763592",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2026.11.02.763592",
+        "created": "2026-11-05"
+      }
+    }
+  },
+  "A5062115118": {
+    "Name": "Herman W. Barkema",
+    "total_new": "1",
+    "publications": {
+      "W7253969074": {
+        "title": "Resistome and genomic surveillance of Staphylococcus aureus isolated from Brazilian dairy cows",
+        "year": "2026-12-01",
+        "publisher": "Microbial Pathogenesis",
+        "author": "Elaine Maria Seles Dorneles, Ana Clara de Serpa Carvalho, Eduarda Moraes Magossi Silva, Amanda Carvalho Rosado Ferreira, Dirc\u00e9ia Aparecida da Costa Cust\u00f3dio, Marcilene Daniel Damasceno, Kelly Mara Gomes Godoy, Andrey Pereira Lage, Vasco Ariston de Carvalho Azevedo, Bertram Brenig, Alessandro de S\u00e1 Guimar\u00e3es, Benjamin Caddey, Diego Borin Nobrega, Herman Wildrik Barkema, Elaine Maria Seles Dorneles, Carine Rodrigues Pereira",
+        "url": "https://doi.org/10.1016/j.micpath.2026.108984",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1016/j.micpath.2026.108984",
+        "created": "2026-12-23"
+      }
+    }
+  },
+  "A5078008559": {
+    "Name": "Trevor Charles",
+    "total_new": "1",
+    "publications": {
+      "W7225876949": {
+        "title": "Faire progresser la surveillance des eaux us\u00e9es gr\u00e2ce \u00e0 la collaboration transfrontali\u00e8re : un r\u00e9sum\u00e9 d'atelier",
+        "year": "2026-11-12",
+        "publisher": "Relev\u00e9 des maladies transmissibles au Canada",
+        "author": "R\u00e9seau int\u00e9gr\u00e9 de surveillance des pathog\u00e8nes (INSPIRE), Jackie Fong, Paul Kilgore, Mehdi Aloosh, Matthew Seeger, Trevor C. Charles, Lawrence D. Goodridge, Marc B Habash, Amanda L. Bidwell, Natalie Knox, Abigail Paulos, R Michael McKay",
+        "url": "https://doi.org/10.14745/ccdr.v52i11a06f",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.14745/ccdr.v52i11a06f",
+        "created": "2026-11-13"
+      }
+    }
+  }
+}
