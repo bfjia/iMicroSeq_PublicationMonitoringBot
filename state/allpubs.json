@@ -4242,7 +4242,7 @@
   },
   "A5062115118": {
     "Name": "Herman W. Barkema",
-    "total_publications": "32",
+    "total_publications": "33",
     "publications": {
       "W7221170214": {
         "title": "Bayesian estimation of true herd-level prevalence and spatial distribution of Salmonella Dublin-seropositive dairy herds in Alberta, Canada",
@@ -4627,12 +4627,24 @@
         "type": "article",
         "doi": "10.1016/j.micpath.2026.108984",
         "created": "2026-12-23"
+      },
+      "W7254183632": {
+        "title": "Iqramul-Haq/bicMIC: bicMIC 0.1.7",
+        "year": "2026-12-23",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "author": "Iqramul Haq, Herman Wildrik Barkema, Juan H. Hernandez-Medrano, Rob Deardon, Diego B. N\u00f3brega",
+        "url": "https://doi.org/10.5281/zenodo.25579657",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "software",
+        "doi": "10.5281/zenodo.25579657",
+        "created": "2026-12-24"
       }
     }
   },
   "A5015254879": {
     "Name": "Diego Borin Nobrega",
-    "total_publications": "20",
+    "total_publications": "21",
     "publications": {
       "W7225151416": {
         "title": "Temporal Trends and Associations of Antimicrobial Use and Resistance in Enterococcus Species From Broiler Farms in Canada",
@@ -4873,6 +4885,18 @@
         "type": "article",
         "doi": "10.3390/antibiotics15121275",
         "created": "2026-12-15"
+      },
+      "W7254183632": {
+        "title": "Iqramul-Haq/bicMIC: bicMIC 0.1.7",
+        "year": "2026-12-23",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "author": "Iqramul Haq, Herman Wildrik Barkema, Juan H. Hernandez-Medrano, Rob Deardon, Diego B. N\u00f3brega",
+        "url": "https://doi.org/10.5281/zenodo.25579657",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "software",
+        "doi": "10.5281/zenodo.25579657",
+        "created": "2026-12-24"
       }
     }
   },
