@@ -1,37 +1,19 @@
 {
-  "A5062115118": {
-    "Name": "Herman W. Barkema",
+  "A5063083987": {
+    "Name": "Rob Beiko",
     "total_new": "1",
     "publications": {
-      "W7254183632": {
-        "title": "Iqramul-Haq/bicMIC: bicMIC 0.1.7",
-        "year": "2026-12-23",
-        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
-        "author": "Iqramul Haq, Herman Wildrik Barkema, Juan H. Hernandez-Medrano, Rob Deardon, Diego B. N\u00f3brega",
-        "url": "https://doi.org/10.5281/zenodo.25579657",
+      "W7254325677": {
+        "title": "GOTeDNA-MPA: An interactive decision-support tool for science-based marine protected area management",
+        "year": "2026-12-01",
+        "publisher": "Ecological Informatics",
+        "author": "Kayley J. Head, Nicholas W. Jeffery, Luke McLean, Ryan R. E. Stanley, J. Andrew Cooper, Robert Gerald Beiko, Eric J. Raes, Claudio DiBacco, Ana\u00efs Lacoursi\u00e8re\u2010Roussel",
+        "url": "https://doi.org/10.1016/j.ecoinf.2026.104226",
         "firstOrLast": false,
         "datasource": "OpenAlex",
-        "type": "software",
-        "doi": "10.5281/zenodo.25579657",
-        "created": "2026-12-24"
-      }
-    }
-  },
-  "A5015254879": {
-    "Name": "Diego Borin Nobrega",
-    "total_new": "1",
-    "publications": {
-      "W7254183632": {
-        "title": "Iqramul-Haq/bicMIC: bicMIC 0.1.7",
-        "year": "2026-12-23",
-        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
-        "author": "Iqramul Haq, Herman Wildrik Barkema, Juan H. Hernandez-Medrano, Rob Deardon, Diego B. N\u00f3brega",
-        "url": "https://doi.org/10.5281/zenodo.25579657",
-        "firstOrLast": true,
-        "datasource": "OpenAlex",
-        "type": "software",
-        "doi": "10.5281/zenodo.25579657",
-        "created": "2026-12-24"
+        "type": "article",
+        "doi": "10.1016/j.ecoinf.2026.104226",
+        "created": "2026-12-25"
       }
     }
   }

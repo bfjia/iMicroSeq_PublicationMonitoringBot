@@ -6408,7 +6408,7 @@
   },
   "A5063083987": {
     "Name": "Rob Beiko",
-    "total_publications": "13",
+    "total_publications": "14",
     "publications": {
       "W7225124747": {
         "title": "Seasonal and Environmental Influences on Microbial Community Dynamics in the Dunk River Watershed, Prince Edward Island, Canada",
@@ -6565,6 +6565,18 @@
         "type": "article",
         "doi": "10.1080/29933935.2026.2776719",
         "created": "2026-12-14"
+      },
+      "W7254325677": {
+        "title": "GOTeDNA-MPA: An interactive decision-support tool for science-based marine protected area management",
+        "year": "2026-12-01",
+        "publisher": "Ecological Informatics",
+        "author": "Kayley J. Head, Nicholas W. Jeffery, Luke McLean, Ryan R. E. Stanley, J. Andrew Cooper, Robert Gerald Beiko, Eric J. Raes, Claudio DiBacco, Ana\u00efs Lacoursi\u00e8re\u2010Roussel",
+        "url": "https://doi.org/10.1016/j.ecoinf.2026.104226",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1016/j.ecoinf.2026.104226",
+        "created": "2026-12-25"
       }
     }
   },
