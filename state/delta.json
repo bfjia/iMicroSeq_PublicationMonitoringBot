@@ -1,1 +1,20 @@
-{}
+{
+  "A5062115118": {
+    "Name": "Herman W. Barkema",
+    "total_new": "1",
+    "publications": {
+      "W7254805080": {
+        "title": "Prescribing Behaviour and Attitudes Toward Antimicrobial Use and Awareness of Antimicrobial Resistance Among Dairy Veterinarians in Algeria",
+        "year": "2026-01-01",
+        "publisher": "Veterinary Medicine International",
+        "author": "Zakaria Meskini, Herman Wildrik Barkema, Abel Bulamu Ekiri, Sagni Ragassa Wadajo",
+        "url": "https://doi.org/10.1155/vmi/2203678",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1155/vmi/2203678",
+        "created": "2026-12-27"
+      }
+    }
+  }
+}

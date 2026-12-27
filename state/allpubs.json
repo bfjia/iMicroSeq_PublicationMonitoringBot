@@ -4008,7 +4008,7 @@
   },
   "A5044801271": {
     "Name": "Robert Michael McKay",
-    "total_publications": "19",
+    "total_publications": "20",
     "publications": {
       "W7226032269": {
         "title": "Spatiotemporal Variability in Wastewater-Derived Carbapenem-Resistance Genes from Diverse Municipal Sources in the Laurentian Great Lakes Catchment",
@@ -4237,12 +4237,24 @@
         "type": "article",
         "doi": "10.1128/mra.01232-25",
         "created": "2025-12-23"
+      },
+      "W7214127674": {
+        "title": "The FunAqua dataset of global fungal biodiversity in aquatic ecosystems",
+        "year": "2026-09-24",
+        "publisher": "Scientific Data",
+        "author": "Victoria Prins, L. Tedersoo, Vladimir S. Mikryukov, P. Paiste, Margot Sepp, Grossart H., Veljo Kisand, Alo Laas, Helen Tammert, Kessy Abarenkov, Ahto Agan, Helen Agasild, Ramsy Agha, Juha M. Alatalo, Julieta Alvarez\u2010Manjarrez, Anetta Ameryk, J. Anderson, Sten Anslan, A. Ant\u00e3o-Geraldes, Adam Antosiak, Julio Arce Funck, Rebeca Arias\u2010Real, Manikandan Ariyan, Mohammad Bahram, Sheel Bansal, Roberto Bao, S. Beck, Priit Bernotas, N. Berry, Stefan Bertilsson, Christina Birnbaum, Maciej Bonk, Alberto Vieira Borges, F. Botez, Francis Q. Brearley, Justin D. Brookes, Daniel Bruno, Agnieszka Budzy\u0144ska, George S. Bullerjahn, Mirco Bundschuh, Bruno Calheiros-Nogueira, Red Calore, Camilla Capelli, Luciano Caputo, Rafael Carballeira, I. Chronis, Fedor Jr \u010ciampor, Zuzana \u010ciamporov\u00e1\u2010Za\u0165ovi\u010dov\u00e1, D. Craig, Zolt\u00e1n Csabai, N. Cukrov, L. da Silva, Elvira de Eyto, J. Delgado, Inta Dimante\u2010Deimantovica, Isabelle Domaizon, Renata Dondajewska, Tyler N. Dornan, Rein Drenkhan, K. Drouillard, Sofia Duarte, Olesya V. Dulya, Artem Dzhulai, Dariusz Dziga, Bastian Egeter, Mikk Espenberg, Sanni M. A. F\u00e4rkkil\u00e4, Stefano Fazi, Alexander Feckler, Encarnaci\u00f3n Fenoy, I. Fernandes, S. Ferreira, V. Ferreira, Tadeusz M. Fleituch, Riccardo Fornaroli, Andr\u00e9 Freiwald, T. Frenken, Paul P.J. Gaffney, Ovidio Garc\u00eda-Oliva, H. Geara, Spyros Gkelis, D. Gohar, Ryszard Go\u0142dyn, Fr\u00e9d\u00e9ric Grandjean, Alena S. Gsell, Cayetano Guti\u00e9rrez\u2010C\u00e1novas, Peter Haase, Niloufar Hagh\u2010Doust, Ted D. Harris, A. Hashem, Sonya M. Havens, B. Heidari, Scott N. Higgins, M. Hosseyni Moghaddam, A. Ibrahim, D. Jerinki\u0107, S. Jones, Maiko Kagami, S. (Saliyah) Kahar, Kersti Kangro",
+        "url": "https://doi.org/10.1038/s41597-026-07729-8",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "data-paper",
+        "doi": "10.1038/s41597-026-07729-8",
+        "created": "2026-09-24"
       }
     }
   },
   "A5062115118": {
     "Name": "Herman W. Barkema",
-    "total_publications": "33",
+    "total_publications": "34",
     "publications": {
       "W7221170214": {
         "title": "Bayesian estimation of true herd-level prevalence and spatial distribution of Salmonella Dublin-seropositive dairy herds in Alberta, Canada",
@@ -4639,6 +4651,18 @@
         "type": "software",
         "doi": "10.5281/zenodo.25579657",
         "created": "2026-12-24"
+      },
+      "W7254805080": {
+        "title": "Prescribing Behaviour and Attitudes Toward Antimicrobial Use and Awareness of Antimicrobial Resistance Among Dairy Veterinarians in Algeria",
+        "year": "2026-01-01",
+        "publisher": "Veterinary Medicine International",
+        "author": "Zakaria Meskini, Herman Wildrik Barkema, Abel Bulamu Ekiri, Sagni Ragassa Wadajo",
+        "url": "https://doi.org/10.1155/vmi/2203678",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1155/vmi/2203678",
+        "created": "2026-12-27"
       }
     }
   },
