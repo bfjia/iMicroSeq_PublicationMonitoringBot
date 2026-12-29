@@ -5394,7 +5394,7 @@
   },
   "A5019833898": {
     "Name": "Rita Isabel Henderson",
-    "total_publications": "4",
+    "total_publications": "5",
     "publications": {
       "W7219700193": {
         "title": "What\u2019s behind the pain? Exploring physicians\u2019 views on prescribing practices and structural factors that contribute to opioid use among Indigenous patients",
@@ -5443,6 +5443,18 @@
         "type": "article",
         "doi": "10.1111/medu.70125",
         "created": "2025-12-13"
+      },
+      "W7254872880": {
+        "title": "Using a pop-quiz approach to teach Indigenous health: engaging learners and addressing resistance",
+        "year": "2026-03-30",
+        "publisher": "Education for Health",
+        "author": "Lynden Lindsay Crowshoe, Anika Sehgal, Anh Ly, Rita Isabel Henderson",
+        "url": "https://doi.org/10.62694/efh.2026.527",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.62694/efh.2026.527",
+        "created": "2026-12-29"
       }
     }
   },
@@ -7356,7 +7368,7 @@
   },
   "A5066530115": {
     "Name": "Robert E. W. Hancock",
-    "total_publications": "15",
+    "total_publications": "16",
     "publications": {
       "W7222095417": {
         "title": "Synthetic host defence peptides modulate phagocytic activity and release of inflammatory mediators by BV-2 microglial cells",
@@ -7537,6 +7549,18 @@
         "type": "article",
         "doi": "10.1021/acsinfecdis.6c01001",
         "created": "2026-11-11"
+      },
+      "W7254903756": {
+        "title": "Design of Ionizable Anionic Liposomes to Reduce Toxicity and Retain Activity of Encapsulated Host Defense Peptides",
+        "year": "2026-12-27",
+        "publisher": "Advanced Healthcare Materials",
+        "author": "Karen Y. T. Chan, Miffy H. Y. Cheng, Ka-Yee Grace Choi, Noushin Akhoundsadegh, Lane Messier, Morgan A. Alford, Kevin Fox, Reza Falsafi, Evan F. Haney, Dominik Witzigmann, Pieter R. Cullis, Robert E. W. Hancock",
+        "url": "https://doi.org/10.1002/adhm.72176",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1002/adhm.72176",
+        "created": "2026-12-29"
       }
     }
   },
