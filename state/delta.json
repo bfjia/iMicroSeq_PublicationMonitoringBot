@@ -1,1 +1,38 @@
-{}
+{
+  "A5004110504": {
+    "Name": "Art FY Poon",
+    "total_new": "1",
+    "publications": {
+      "W7255210938": {
+        "title": "Switching to dolutegravir transiently increases immune activation and HIV-1 latency reversal",
+        "year": "2026-12-23",
+        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "author": "Sarah Gowanlock, J. Natalie Howard, Isabella Sengsouk, Feben Habtehyimer, Jorge Vargas R, Aggrey Anok, Taddeo Kityamuweesi, Stephen Tomusange, Edward Nelson Kankaka, Nora Auma, Julian Dumayas, Mark A. Brockman, Thomas C. Quinn, Elizabeth A. Thompson, Art F. Y. Poon, Ronald M. Galiwango, Steven James Reynolds, Jessica Prodger, Andrew Redd",
+        "url": "https://doi.org/10.64898/2026.12.17.774801",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": "10.64898/2026.12.17.774801",
+        "created": "2026-12-31"
+      }
+    }
+  },
+  "A5043724136": {
+    "Name": "Christopher T. DeGroot",
+    "total_new": "1",
+    "publications": {
+      "W7255281036": {
+        "title": "Which sewer samples can locate a neighbourhood outbreak? Identifiability and design of wastewater sampling plans on a city network",
+        "year": "2026-12-17",
+        "publisher": "arXiv",
+        "author": "Christopher T. DeGroot, Anthony P. R. Sherratt, Ana C. Ruiz Pardo",
+        "url": "https://arxiv.org/abs/2612.47330",
+        "firstOrLast": true,
+        "datasource": "OpenAlex",
+        "type": "preprint",
+        "doi": null,
+        "created": "2026-12-31"
+      }
+    }
+  }
+}
