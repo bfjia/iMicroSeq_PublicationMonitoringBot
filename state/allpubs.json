@@ -1081,7 +1081,7 @@
   },
   "A5101930096": {
     "Name": "Ayush Kumar",
-    "total_publications": "3",
+    "total_publications": "4",
     "publications": {
       "W7213437833": {
         "title": "Cancer Care Cannot Wait: Delivering Services in a Resource-Limited Setting",
@@ -1118,6 +1118,18 @@
         "type": "preprint",
         "doi": "10.2139/ssrn.6573224",
         "created": "2026-04-15"
+      },
+      "W7165569331": {
+        "title": "Ultra-high vacuum compatible AA6061-SS316L tubular transition joint",
+        "year": "2026-06-22",
+        "publisher": "Nuclear Engineering and Design",
+        "author": "A.Bhardwaj, P. Ganesh, P. Gupta, M.K. Swami, Abhay Kumar, Chitta Ranjan Das",
+        "url": "https://doi.org/10.1016/j.nucengdes.2026.115065",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1016/j.nucengdes.2026.115065",
+        "created": "2026-06-23"
       }
     }
   },
@@ -6870,7 +6882,7 @@
   },
   "A5038822237": {
     "Name": "Rees Kassen",
-    "total_publications": "8",
+    "total_publications": "9",
     "publications": {
       "W7214808700": {
         "title": "Identifying Patterns of Selection at Synonymous Sites in a Pseudomonas Phylogeny",
@@ -6967,6 +6979,18 @@
         "type": "article",
         "doi": "10.1016/j.celrep.2026.118037",
         "created": "2026-09-22"
+      },
+      "W7255371532": {
+        "title": "Environmental Surveillance for SARS-CoV-2, Influenza, RSV, and H5N1: A Multicenter Prospective Surveillance Study at Emergency Departments and Animal Care Facilities",
+        "year": "2026-12-23",
+        "publisher": "Open Forum Infectious Diseases",
+        "author": "Harshita Chaudhary, Patricia Olar, Emil Hodzic-Santor, Sarah Clarke, Aaron J. Hinz, Tamara Van Bakel, Lucas Castellani, Laura A. Hug, Rees Kassen, Derek R. MacFadden, Caroline Nott, Alex Wong, Karla Bozic, Logan Coccimiglio, Teresa A. Gawargy, Nicholas Hamzea, Chris Kandel, Allison McGeer, Chris Sharp, Scott Weese, Minqing Ivy Yang, Jennie Johnstone, Michael Fralick",
+        "url": "https://doi.org/10.1093/ofid/ofag840",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1093/ofid/ofag840",
+        "created": "2027-01-01"
       }
     }
   },
@@ -8556,7 +8580,7 @@
   },
   "A5020213915": {
     "Name": "Hugo Asselin",
-    "total_publications": "25",
+    "total_publications": "26",
     "publications": {
       "W7225157540": {
         "title": "Planning under uncertainty: Explaining divergences between planned and harvested areas in Qu\u00e9bec\u2019s public forests (1999\u20132013)",
@@ -8857,6 +8881,18 @@
         "type": "article",
         "doi": "10.15560/22.6.1269",
         "created": "2026-12-12"
+      },
+      "W7255377655": {
+        "title": "Exploring the meanings of chronic pain among Indigenous people through art workshops",
+        "year": "2026-12-31",
+        "publisher": "Pain",
+        "author": "Jos\u00e9anne Desrosiers, Hugo Asselin, Am\u00e9lie Blanchet Garneau, Laroche Stephane, Elizabeth Larouche, Nancy Julien",
+        "url": "https://doi.org/10.1097/j.pain.0000000000004166",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.1097/j.pain.0000000000004166",
+        "created": "2027-01-01"
       }
     }
   },

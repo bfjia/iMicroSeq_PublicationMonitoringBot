@@ -1,37 +1,37 @@
 {
-  "A5004110504": {
-    "Name": "Art FY Poon",
+  "A5038822237": {
+    "Name": "Rees Kassen",
     "total_new": "1",
     "publications": {
-      "W7255210938": {
-        "title": "Switching to dolutegravir transiently increases immune activation and HIV-1 latency reversal",
+      "W7255371532": {
+        "title": "Environmental Surveillance for SARS-CoV-2, Influenza, RSV, and H5N1: A Multicenter Prospective Surveillance Study at Emergency Departments and Animal Care Facilities",
         "year": "2026-12-23",
-        "publisher": "bioRxiv (Cold Spring Harbor Laboratory)",
-        "author": "Sarah Gowanlock, J. Natalie Howard, Isabella Sengsouk, Feben Habtehyimer, Jorge Vargas R, Aggrey Anok, Taddeo Kityamuweesi, Stephen Tomusange, Edward Nelson Kankaka, Nora Auma, Julian Dumayas, Mark A. Brockman, Thomas C. Quinn, Elizabeth A. Thompson, Art F. Y. Poon, Ronald M. Galiwango, Steven James Reynolds, Jessica Prodger, Andrew Redd",
-        "url": "https://doi.org/10.64898/2026.12.17.774801",
+        "publisher": "Open Forum Infectious Diseases",
+        "author": "Harshita Chaudhary, Patricia Olar, Emil Hodzic-Santor, Sarah Clarke, Aaron J. Hinz, Tamara Van Bakel, Lucas Castellani, Laura A. Hug, Rees Kassen, Derek R. MacFadden, Caroline Nott, Alex Wong, Karla Bozic, Logan Coccimiglio, Teresa A. Gawargy, Nicholas Hamzea, Chris Kandel, Allison McGeer, Chris Sharp, Scott Weese, Minqing Ivy Yang, Jennie Johnstone, Michael Fralick",
+        "url": "https://doi.org/10.1093/ofid/ofag840",
         "firstOrLast": false,
         "datasource": "OpenAlex",
-        "type": "preprint",
-        "doi": "10.64898/2026.12.17.774801",
-        "created": "2026-12-31"
+        "type": "article",
+        "doi": "10.1093/ofid/ofag840",
+        "created": "2027-01-01"
       }
     }
   },
-  "A5043724136": {
-    "Name": "Christopher T. DeGroot",
+  "A5020213915": {
+    "Name": "Hugo Asselin",
     "total_new": "1",
     "publications": {
-      "W7255281036": {
-        "title": "Which sewer samples can locate a neighbourhood outbreak? Identifiability and design of wastewater sampling plans on a city network",
-        "year": "2026-12-17",
-        "publisher": "arXiv",
-        "author": "Christopher T. DeGroot, Anthony P. R. Sherratt, Ana C. Ruiz Pardo",
-        "url": "https://arxiv.org/abs/2612.47330",
-        "firstOrLast": true,
+      "W7255377655": {
+        "title": "Exploring the meanings of chronic pain among Indigenous people through art workshops",
+        "year": "2026-12-31",
+        "publisher": "Pain",
+        "author": "Jos\u00e9anne Desrosiers, Hugo Asselin, Am\u00e9lie Blanchet Garneau, Laroche Stephane, Elizabeth Larouche, Nancy Julien",
+        "url": "https://doi.org/10.1097/j.pain.0000000000004166",
+        "firstOrLast": false,
         "datasource": "OpenAlex",
-        "type": "preprint",
-        "doi": null,
-        "created": "2026-12-31"
+        "type": "article",
+        "doi": "10.1097/j.pain.0000000000004166",
+        "created": "2027-01-01"
       }
     }
   }
