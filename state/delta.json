@@ -1,37 +1,19 @@
 {
-  "A5038822237": {
-    "Name": "Rees Kassen",
+  "A5042633786": {
+    "Name": "Tim A. McAllister",
     "total_new": "1",
     "publications": {
-      "W7255371532": {
-        "title": "Environmental Surveillance for SARS-CoV-2, Influenza, RSV, and H5N1: A Multicenter Prospective Surveillance Study at Emergency Departments and Animal Care Facilities",
-        "year": "2026-12-23",
-        "publisher": "Open Forum Infectious Diseases",
-        "author": "Harshita Chaudhary, Patricia Olar, Emil Hodzic-Santor, Sarah Clarke, Aaron J. Hinz, Tamara Van Bakel, Lucas Castellani, Laura A. Hug, Rees Kassen, Derek R. MacFadden, Caroline Nott, Alex Wong, Karla Bozic, Logan Coccimiglio, Teresa A. Gawargy, Nicholas Hamzea, Chris Kandel, Allison McGeer, Chris Sharp, Scott Weese, Minqing Ivy Yang, Jennie Johnstone, Michael Fralick",
-        "url": "https://doi.org/10.1093/ofid/ofag840",
+      "W7255742002": {
+        "title": "Multi-RNAomes Reveal a Landscape of Transcriptional Regulatory Responses to Liver Abscesses",
+        "year": "2027-01-01",
+        "publisher": "International Journal of Biological Sciences",
+        "author": "Yixin Wang, Jian Wang, Robert J. Gruninger, Tim Angus McAllister, Rahat Zaheer, Lingzhao Fang, Yanhong Chen, Le Luo Guan",
+        "url": "https://doi.org/10.7150/ijbs.139246",
         "firstOrLast": false,
         "datasource": "OpenAlex",
         "type": "article",
-        "doi": "10.1093/ofid/ofag840",
-        "created": "2027-01-01"
-      }
-    }
-  },
-  "A5020213915": {
-    "Name": "Hugo Asselin",
-    "total_new": "1",
-    "publications": {
-      "W7255377655": {
-        "title": "Exploring the meanings of chronic pain among Indigenous people through art workshops",
-        "year": "2026-12-31",
-        "publisher": "Pain",
-        "author": "Jos\u00e9anne Desrosiers, Hugo Asselin, Am\u00e9lie Blanchet Garneau, Laroche Stephane, Elizabeth Larouche, Nancy Julien",
-        "url": "https://doi.org/10.1097/j.pain.0000000000004166",
-        "firstOrLast": false,
-        "datasource": "OpenAlex",
-        "type": "article",
-        "doi": "10.1097/j.pain.0000000000004166",
-        "created": "2027-01-01"
+        "doi": "10.7150/ijbs.139246",
+        "created": "2027-01-02"
       }
     }
   }

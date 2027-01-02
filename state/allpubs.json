@@ -1405,7 +1405,7 @@
   },
   "A5042633786": {
     "Name": "Tim A. McAllister",
-    "total_publications": "44",
+    "total_publications": "45",
     "publications": {
       "W7221010631": {
         "title": "Draft genome sequences of Bibersteinia trehalosi isolates from western Canadian feedlot cattle",
@@ -1934,6 +1934,18 @@
         "type": "article",
         "doi": "10.1038/s41467-026-81255-4",
         "created": "2026-12-23"
+      },
+      "W7255742002": {
+        "title": "Multi-RNAomes Reveal a Landscape of Transcriptional Regulatory Responses to Liver Abscesses",
+        "year": "2027-01-01",
+        "publisher": "International Journal of Biological Sciences",
+        "author": "Yixin Wang, Jian Wang, Robert J. Gruninger, Tim Angus McAllister, Rahat Zaheer, Lingzhao Fang, Yanhong Chen, Le Luo Guan",
+        "url": "https://doi.org/10.7150/ijbs.139246",
+        "firstOrLast": false,
+        "datasource": "OpenAlex",
+        "type": "article",
+        "doi": "10.7150/ijbs.139246",
+        "created": "2027-01-02"
       }
     }
   },
